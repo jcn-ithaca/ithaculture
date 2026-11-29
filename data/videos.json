@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T08:43:17Z",
+ "updated": "2026-11-29T08:42:56Z",
  "videos": [
   {
    "venue": "State Theatre",
@@ -20,33 +20,23 @@
    "channel": "THE CELTS",
    "channel_url": "https://www.youtube.com/@TheCeltsMusic",
    "note": "\"Christmas with The Celts\". Channel name is exactly the band's (Nashville-based, led by Ric Blair) and its uploads are this touring holiday show (also \"2021 Christmas with the Celts tour\"); oEmbed 200."
+  },
+  {
+   "venue": "State Theatre",
+   "title": "Béla Fleck: My Bluegrass Heart",
+   "date": "2026-12-06",
+   "performer": "Béla Fleck",
+   "youtube_id": "3fxFP7i-R_4",
+   "channel": "BelaFleckVEVO",
+   "channel_url": "https://www.youtube.com/@BelaFleckVEVO",
+   "note": "\"Béla Fleck - Strider - Live Heart (feat. Sierra Hull & Molly Tuttle)\"; official BelaFleckVEVO channel (VEVO), live bluegrass clip matching the My Bluegrass Heart tour."
   }
  ],
  "checked": [
   {
-   "venue": "K-HOUSE",
-   "title": "Truth Decay & Jeremy and The Toe Beans",
-   "date": "2026-11-28"
-  },
-  {
-   "venue": "K-HOUSE",
-   "title": "Club QSpace: DJ Heathen Sinford & DJ Just Alex",
-   "date": "2026-11-28"
-  },
-  {
-   "venue": "Visit Ithaca",
-   "title": "MAQ at the South Hill Cider Community Concert Series",
-   "date": "2026-11-28"
-  },
-  {
    "venue": "Liquid State Brewing",
    "title": "Tru Bleu w/ 4 Word Days & Dirtroad Dandelions",
    "date": "2026-11-29"
-  },
-  {
-   "venue": "Misc",
-   "title": "GOBBLE SMACKED bingo",
-   "date": "2026-11-28"
   },
   {
    "venue": "Brewer's Kitchen & Taproom",
@@ -202,6 +192,31 @@
    "venue": "The Cherry Arts",
    "title": "Fingerlakes Follies",
    "date": "2026-12-05"
+  },
+  {
+   "venue": "Table for One Trivia",
+   "title": "Trivia: On Trend/WILD CARD/G'Day, Mate",
+   "date": "2026-12-01"
+  },
+  {
+   "venue": "Table for One Trivia",
+   "title": "Trivia: On Trend/WILD CARD/G'Day, Mate",
+   "date": "2026-12-03"
+  },
+  {
+   "venue": "K-HOUSE",
+   "title": "Tripwire: Basement Techno All Night",
+   "date": "2026-12-05"
+  },
+  {
+   "venue": "Cornell Music",
+   "title": "Cornell Jazz Combo Showcase",
+   "date": "2026-12-06"
+  },
+  {
+   "venue": "Cornell Music",
+   "title": "Cornell Chorus & Glee Club: Lessons & Carols",
+   "date": "2026-12-06"
   }
  ]
 }
