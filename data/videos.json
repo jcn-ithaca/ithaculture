@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T08:42:56Z",
+ "updated": "2026-11-30T08:42:26Z",
  "videos": [
   {
    "venue": "State Theatre",
@@ -33,11 +33,6 @@
   }
  ],
  "checked": [
-  {
-   "venue": "Liquid State Brewing",
-   "title": "Tru Bleu w/ 4 Word Days & Dirtroad Dandelions",
-   "date": "2026-11-29"
-  },
   {
    "venue": "Brewer's Kitchen & Taproom",
    "title": "DJ Bingo-Every Tuesday",
@@ -107,11 +102,6 @@
    "venue": "Liquid State Brewing",
    "title": "Karaoke Night with Lil' B!",
    "date": "2026-12-03"
-  },
-  {
-   "venue": "Visit Ithaca",
-   "title": "Ithaca Sunday Squares",
-   "date": "2026-11-29"
   },
   {
    "venue": "Visit Ithaca",
@@ -217,6 +207,31 @@
    "venue": "Cornell Music",
    "title": "Cornell Chorus & Glee Club: Lessons & Carols",
    "date": "2026-12-06"
+  },
+  {
+   "venue": "Visit Ithaca",
+   "title": "Ithaca College Symphony Orchestra",
+   "date": "2026-12-02"
+  },
+  {
+   "venue": "Cornell Music",
+   "title": "Cornell Chorus & Glee Club: Lessons & Carols",
+   "date": "2026-12-07"
+  },
+  {
+   "venue": "Liquid State Brewing",
+   "title": "Old Time Jam",
+   "date": "2026-12-07"
+  },
+  {
+   "venue": "K-HOUSE",
+   "title": "Poetry & Prose - Open Mic Night at Room K",
+   "date": "2026-12-07"
+  },
+  {
+   "venue": "Cornell Music",
+   "title": "2026 Korean Noraebang Contest",
+   "date": "2026-12-07"
   }
  ]
 }
