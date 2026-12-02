@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T08:43:44Z",
+ "updated": "2026-12-02T08:43:16Z",
  "videos": [
   {
    "venue": "State Theatre",
@@ -32,8 +32,8 @@
    "note": "\"Béla Fleck - Strider - Live Heart (feat. Sierra Hull & Molly Tuttle)\"; official BelaFleckVEVO channel (VEVO), live bluegrass clip matching the My Bluegrass Heart tour."
   },
   {
-   "venue": "Misc",
-   "title": "Ringworm + Praun + No End + Necrotize",
+   "venue": "Liquid State Brewing",
+   "title": "Ringworm w/ Praun, No End & Necrotize",
    "date": "2026-12-06",
    "performer": "Ringworm",
    "youtube_id": "cAUpjakUckE",
@@ -43,21 +43,6 @@
   }
  ],
  "checked": [
-  {
-   "venue": "Brewer's Kitchen & Taproom",
-   "title": "DJ Bingo-Every Tuesday",
-   "date": "2026-12-01"
-  },
-  {
-   "venue": "K-HOUSE",
-   "title": "Comedy Night",
-   "date": "2026-12-01"
-  },
-  {
-   "venue": "Cornell Music",
-   "title": "Arthur Siyun Li, piano",
-   "date": "2026-12-01"
-  },
   {
    "venue": "Cornell Music",
    "title": "Midday Music for Organ: Tradition and Experimentation",
@@ -149,16 +134,6 @@
    "date": "2026-12-04"
   },
   {
-   "venue": "Visit Ithaca",
-   "title": "Ithaca College Opera Workshop",
-   "date": "2026-12-01"
-  },
-  {
-   "venue": "Visit Ithaca",
-   "title": "Ithaca College Wind Ensemble",
-   "date": "2026-12-01"
-  },
-  {
    "venue": "Cornell Music",
    "title": "Music and Digital Gameplay Concert",
    "date": "2026-12-05"
@@ -187,11 +162,6 @@
    "venue": "The Cherry Arts",
    "title": "Fingerlakes Follies",
    "date": "2026-12-05"
-  },
-  {
-   "venue": "Table for One Trivia",
-   "title": "Trivia: On Trend/WILD CARD/G'Day, Mate",
-   "date": "2026-12-01"
   },
   {
    "venue": "Table for One Trivia",
@@ -237,26 +207,6 @@
    "venue": "Cornell Music",
    "title": "2026 Korean Noraebang Contest",
    "date": "2026-12-07"
-  },
-  {
-   "venue": "Misc",
-   "title": "Traonach Irish music session",
-   "date": "2026-12-01"
-  },
-  {
-   "venue": "Misc",
-   "title": "Tuesday Trivia Night",
-   "date": "2026-12-01"
-  },
-  {
-   "venue": "Misc",
-   "title": "Tuesday Trivia",
-   "date": "2026-12-01"
-  },
-  {
-   "venue": "Misc",
-   "title": "Afrocuban Dance Class with Live Drumming",
-   "date": "2026-12-01"
   },
   {
    "venue": "Misc",
@@ -317,6 +267,66 @@
    "venue": "Cornell Music",
    "title": "Student Chamber Music Recital",
    "date": "2026-12-08"
+  },
+  {
+   "venue": "The Cherry Arts",
+   "title": "The Saltonstall Exhibition",
+   "date": "2026-12-02"
+  },
+  {
+   "venue": "Visit Ithaca",
+   "title": "The Rongo Band @ South Hill Cider Community Concert Series",
+   "date": "2026-12-03"
+  },
+  {
+   "venue": "Visit Ithaca",
+   "title": "Vinyl Showcase",
+   "date": "2026-12-03"
+  },
+  {
+   "venue": "K-HOUSE",
+   "title": "The Meadowlark Ribbon Cutting & Community Open House",
+   "date": "2026-12-04"
+  },
+  {
+   "venue": "Cornell Music",
+   "title": "Holiday Swing Dance",
+   "date": "2026-12-09"
+  },
+  {
+   "venue": "Brewer's Kitchen & Taproom",
+   "title": "MYSTERY FLIGHT NIGHT",
+   "date": "2026-12-09"
+  },
+  {
+   "venue": "Argos Inn",
+   "title": "Argos Grove: Jazz Trio Performance",
+   "date": "2026-12-09"
+  },
+  {
+   "venue": "Hopshire",
+   "title": "Trivia Night!",
+   "date": "2026-12-09"
+  },
+  {
+   "venue": "K-HOUSE",
+   "title": "Reggae Underground",
+   "date": "2026-12-09"
+  },
+  {
+   "venue": "Cornell Music",
+   "title": "Cornell Concerto Competition Finals",
+   "date": "2026-12-10"
+  },
+  {
+   "venue": "K-HOUSE",
+   "title": "Kevin Dossinger",
+   "date": "2026-12-10"
+  },
+  {
+   "venue": "Liquid State Brewing",
+   "title": "Astronomy On Tap!",
+   "date": "2026-12-10"
   }
  ]
 }
