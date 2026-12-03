@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T15:16:37Z",
+  "updated": "2026-12-03T15:15:16Z",
   "emails": [
     {
       "id": "1a175b8c05a34490",
@@ -55,120 +55,21 @@
       "id": "1a22cd58ed1fab42",
       "subject": "Muse: Ithaca nightlife this week (Nov 30-Dec 6)",
       "date": "2026-11-30T14:22:02Z"
+    },
+    {
+      "id": "1a23c4c5614e6845",
+      "subject": "Muse: Ithaca nightlife this weekend (Dec 3-6)",
+      "date": "2026-12-03T14:26:05Z"
     }
   ],
   "events": [
     {
-      "title": "Afrocuban Percussion Class with Adolfo",
-      "where": "TreeHouse Studio, 119 S Cayuga St",
-      "start": "2026-11-30T18:00",
-      "end": "2026-11-30T19:15",
-      "url": "",
-      "description": "$15 (sliding scale)."
-    },
-    {
-      "title": "Finger Lakes Fiddle Orchestra Concert",
-      "where": "First Baptist Church, 309 N Cayuga St",
-      "start": "2026-11-30T19:00",
-      "end": "2026-11-30T20:00",
-      "url": "",
-      "description": "Free."
-    },
-    {
-      "title": "Traonach Irish music session",
-      "where": "Bike Bar, 314 E State St",
-      "start": "2026-12-01",
-      "end": "",
-      "url": "",
-      "description": "Time not listed; check Bike Bar's page."
-    },
-    {
-      "title": "Tuesday Trivia Night",
-      "where": "Collegetown Bagels, 420 College Ave",
-      "start": "2026-12-01T18:00",
-      "end": "2026-12-01T20:00",
-      "url": "",
-      "description": "Free; $40 gift card for the winning team."
-    },
-    {
-      "title": "Tuesday Trivia",
-      "where": "Personal Best Brewing, 321 W State St",
-      "start": "2026-12-01T18:30",
-      "end": "",
-      "url": "",
-      "description": "Check venue page for details."
-    },
-    {
-      "title": "Comedy Open Mic",
-      "where": "K-HOUSE, 121 W State St",
-      "start": "2026-12-01T19:00",
-      "end": "2026-12-01T21:00",
-      "url": "",
-      "description": ""
-    },
-    {
-      "title": "Arthur Siyun Li, piano",
-      "where": "Barnes Hall, Cornell",
-      "start": "2026-12-01T19:30",
-      "end": "",
-      "url": "",
-      "description": "Free."
-    },
-    {
-      "title": "Afrocuban Dance Class with Live Drumming",
-      "where": "TreeHouse Studio, 119 S Cayuga St",
-      "start": "2026-12-01T19:30",
-      "end": "",
-      "url": "",
-      "description": ""
-    },
-    {
-      "title": "Midday Music for Organ",
-      "where": "Sage Chapel, Cornell",
-      "start": "2026-12-02T12:30",
-      "end": "",
-      "url": "",
-      "description": "Free."
-    },
-    {
-      "title": "Jazz trio",
-      "where": "Bar Argos, 408 E State St",
-      "start": "2026-12-02T17:30",
-      "end": "2026-12-02T19:30",
-      "url": "",
-      "description": ""
-    },
-    {
-      "title": "Maytag Virgin (play)",
-      "where": "Kitchen Theatre, 417 W State St",
-      "start": "2026-12-02T19:00",
-      "end": "",
-      "url": "",
-      "description": "Check venue page for tickets."
-    },
-    {
-      "title": "Student Chamber Music Recital",
-      "where": "Barnes Hall, Cornell",
-      "start": "2026-12-02T19:30",
-      "end": "",
-      "url": "",
-      "description": "Free."
-    },
-    {
-      "title": "O Christmas Tea: A British Comedy",
-      "where": "State Theatre, 107 W State St",
-      "start": "2026-12-02T19:30",
-      "end": "",
-      "url": "",
-      "description": "Tickets from $45."
-    },
-    {
-      "title": "Student Voice Program Recitals",
+      "title": "Student Voice Program Recital",
       "where": "Barnes Hall, Cornell",
       "start": "2026-12-03T17:30",
       "end": "",
       "url": "",
-      "description": "At 5:30pm and 7:30pm; check Cornell events page for details."
+      "description": "Free."
     },
     {
       "title": "Table for One Trivia",
@@ -179,12 +80,68 @@
       "description": "Free; $40 gift card for the winning team."
     },
     {
-      "title": "Jesse Csax (jazz)",
-      "where": "Bike Bar, 314 E State St",
+      "title": "Dance & Music Classes with Adolfo Castillo",
+      "where": "TreeHouse Studio, 119 S Cayuga St",
+      "start": "2026-12-03T18:30",
+      "end": "",
+      "url": "",
+      "description": "Check venue page for details."
+    },
+    {
+      "title": "Shelf Life",
+      "where": "Angry Mom Records, downtown",
       "start": "2026-12-03T19:00",
       "end": "",
       "url": "",
-      "description": ""
+      "description": "Check venue page for details."
+    },
+    {
+      "title": "London McDaniel & Lava, Jazz & Blues Night",
+      "where": "Ithaca 5 & Dime, 619 W State St",
+      "start": "2026-12-03T19:00",
+      "end": "2026-12-03T21:00",
+      "url": "",
+      "description": "Check venue page for details."
+    },
+    {
+      "title": "Jones et al.",
+      "where": "K-HOUSE, Room K, 121 W State St",
+      "start": "2026-12-03T19:00",
+      "end": "2026-12-03T21:00",
+      "url": "",
+      "description": "Check venue page for details."
+    },
+    {
+      "title": "Jesse Collins Quartet (Jesse Csax), jazz",
+      "where": "Bike Bar, 314 E State St",
+      "start": "2026-12-03T19:00",
+      "end": "2026-12-03T22:00",
+      "url": "",
+      "description": "Check venue page for details."
+    },
+    {
+      "title": "Maytag Virgin (play, preview)",
+      "where": "Kitchen Theatre, 417 W State St",
+      "start": "2026-12-03T19:00",
+      "end": "",
+      "url": "",
+      "description": "Holiday party from 6:30pm; preview party $10, previews name-your-price from $1."
+    },
+    {
+      "title": "Student Voice Program Recital (7:30pm)",
+      "where": "Barnes Hall, Cornell",
+      "start": "2026-12-03T19:30",
+      "end": "",
+      "url": "",
+      "description": "Free."
+    },
+    {
+      "title": "Karaoke Night with Lil B",
+      "where": "Liquid State, 620 W Green St",
+      "start": "2026-12-03T20:00",
+      "end": "2026-12-03T22:00",
+      "url": "",
+      "description": "Free."
     },
     {
       "title": "December Gallery Night",
@@ -192,15 +149,31 @@
       "start": "2026-12-04T17:00",
       "end": "2026-12-04T20:00",
       "url": "",
-      "description": ""
+      "description": "Free."
     },
     {
-      "title": "'Twas the Night Before Krampus: Puppet Open Mic",
+      "title": "John Simon & Friends, Busking for Justice",
+      "where": "Cafe DeWitt, 215 N Cayuga St",
+      "start": "2026-12-04T17:30",
+      "end": "2026-12-04T19:00",
+      "url": "",
+      "description": "Check venue page for details."
+    },
+    {
+      "title": "Twas the Night Before Krampus: Puppet Open Mic",
       "where": "Liquid State, 620 W Green St",
       "start": "2026-12-04T19:00",
       "end": "2026-12-04T21:00",
       "url": "",
-      "description": "$15."
+      "description": "$15, 21+."
+    },
+    {
+      "title": "Maytag Virgin (play)",
+      "where": "Kitchen Theatre, 417 W State St",
+      "start": "2026-12-04T19:00",
+      "end": "",
+      "url": "",
+      "description": "$45-$55 (party tickets $65)."
     },
     {
       "title": "Bjerken Piano Studio Recital",
@@ -208,7 +181,7 @@
       "start": "2026-12-04T19:30",
       "end": "",
       "url": "",
-      "description": "Check venue page for details."
+      "description": "Free."
     },
     {
       "title": "Metasequoia",
@@ -222,9 +195,17 @@
       "title": "Colombia Night: Noche de Velitas",
       "where": "TreeHouse Studio, 119 S Cayuga St",
       "start": "2026-12-04T20:30",
+      "end": "2026-12-05T01:00",
+      "url": "",
+      "description": "Holiday fiesta, dance lesson, DJ; check venue page for cover."
+    },
+    {
+      "title": "Five at the Door",
+      "where": "Bookies, 119 E State St",
+      "start": "2026-12-04T22:00",
       "end": "",
       "url": "",
-      "description": "Holiday fiesta, dance lesson, DJ."
+      "description": "Check venue page for details."
     },
     {
       "title": "Downtown Ithaca Winter Holiday Bash",
@@ -232,7 +213,7 @@
       "start": "2026-12-05T11:00",
       "end": "2026-12-05T20:00",
       "url": "",
-      "description": "Free; Family Silent Disco 6-8pm."
+      "description": "Free; Silent Disco 6-8pm."
     },
     {
       "title": "Music and Digital Gameplay Concert",
@@ -243,12 +224,20 @@
       "description": "Free."
     },
     {
+      "title": "PWHL Opening Weekend Watch Party",
+      "where": "The Rhine House, 632 W Seneca St",
+      "start": "2026-12-05T15:00",
+      "end": "",
+      "url": "",
+      "description": "Games at 3pm and 7pm; friendship bracelet station."
+    },
+    {
       "title": "Prohibition Walking Tour: Repeal Day Edition",
       "where": "Tompkins Center for History & Culture, 110 N Tioga St",
       "start": "2026-12-05T17:00",
       "end": "",
       "url": "",
-      "description": "Check venue page for tickets."
+      "description": "$15; starts at the History Center."
     },
     {
       "title": "Krampusnacht",
@@ -256,7 +245,7 @@
       "start": "2026-12-05T17:30",
       "end": "2026-12-06T00:00",
       "url": "",
-      "description": "Gather 5:30pm, parade to Liquid State, party until midnight; $6."
+      "description": "Parade to Liquid State, party until midnight; $6, fundraiser for the Ithaca Children's Garden."
     },
     {
       "title": "The Analogue Sons (dub)",
@@ -275,6 +264,14 @@
       "description": "$75 and up ($25 under 21)."
     },
     {
+      "title": "Maytag Virgin (play)",
+      "where": "Kitchen Theatre, 417 W State St",
+      "start": "2026-12-05T19:00",
+      "end": "",
+      "url": "",
+      "description": "$45-$55."
+    },
+    {
       "title": "Christmas With The Celts",
       "where": "State Theatre, 107 W State St",
       "start": "2026-12-05T19:30",
@@ -291,12 +288,52 @@
       "description": "Free."
     },
     {
+      "title": "Bug Day, Simple, Six Pound Test, Freeway Art",
+      "where": "Nocturnal Cafe, 103 S Geneva St",
+      "start": "2026-12-05T20:00",
+      "end": "",
+      "url": "",
+      "description": "Check venue page for details."
+    },
+    {
+      "title": "Dr. Stut and Ten2Eleven (techno)",
+      "where": "K-HOUSE, Room K, 121 W State St",
+      "start": "2026-12-05T22:00",
+      "end": "",
+      "url": "",
+      "description": "Check venue page for details."
+    },
+    {
+      "title": "Maytag Virgin (play, matinee)",
+      "where": "Kitchen Theatre, 417 W State St",
+      "start": "2026-12-06T14:00",
+      "end": "",
+      "url": "",
+      "description": "$45-$55."
+    },
+    {
       "title": "Cornell Jazz Combo Showcase",
       "where": "Lincoln Hall B20, Cornell",
       "start": "2026-12-06T15:00",
       "end": "",
       "url": "",
-      "description": "At 3pm and 5pm; free."
+      "description": "Free; also at 5pm."
+    },
+    {
+      "title": "Cornell Jazz Combo Showcase (5pm)",
+      "where": "Lincoln Hall B20, Cornell",
+      "start": "2026-12-06T17:00",
+      "end": "",
+      "url": "",
+      "description": "Free."
+    },
+    {
+      "title": "Ringworm + Praun + No End + Necrotize",
+      "where": "Liquid State, 620 W Green St",
+      "start": "2026-12-06T17:30",
+      "end": "",
+      "url": "",
+      "description": "Doors 5pm; $15 advance / $20 door."
     },
     {
       "title": "Cornell Chorus & Glee Club: Lessons & Carols",
@@ -304,7 +341,7 @@
       "start": "2026-12-06T19:00",
       "end": "",
       "url": "",
-      "description": "Check venue page for details."
+      "description": "Free."
     },
     {
       "title": "Bela Fleck: My Bluegrass Heart",
@@ -313,14 +350,6 @@
       "end": "",
       "url": "",
       "description": "$39.50-$59.50."
-    },
-    {
-      "title": "Ringworm + Praun + No End + Necrotize",
-      "where": "Liquid State, 620 W Green St",
-      "start": "2026-12-06T19:30",
-      "end": "",
-      "url": "",
-      "description": "$15 advance / $20 door."
     }
   ]
 }
