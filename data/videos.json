@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T08:42:49Z",
+ "updated": "2026-12-03T08:47:34Z",
  "videos": [
   {
    "venue": "State Theatre",
@@ -262,6 +262,41 @@
    "venue": "Liquid State Brewing",
    "title": "Astronomy On Tap!",
    "date": "2026-12-10"
+  },
+  {
+   "venue": "Argos Inn",
+   "title": "Venissa Santi 3rio with Rosa Pullman",
+   "date": "2026-12-10"
+  },
+  {
+   "venue": "Hopshire",
+   "title": "Live Music – Notorious Stringbusters",
+   "date": "2026-12-11"
+  },
+  {
+   "venue": "K-HOUSE",
+   "title": "Swingin' In A Winter Wonderland",
+   "date": "2026-12-11"
+  },
+  {
+   "venue": "Liquid State Brewing",
+   "title": "Nectar Presents: Phestivus 6!",
+   "date": "2026-12-11"
+  },
+  {
+   "venue": "Cornell Music",
+   "title": "Ariel Mo, piano",
+   "date": "2026-12-11"
+  },
+  {
+   "venue": "State Theatre",
+   "title": "Ithaca Ballet Presents: The Nutcracker (Friday 7:30)",
+   "date": "2026-12-11"
+  },
+  {
+   "venue": "K-HOUSE",
+   "title": "Ithaca Music Week (IMW) x IC Boiler Room",
+   "date": "2026-12-11"
   }
  ]
 }
