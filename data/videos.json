@@ -1,16 +1,6 @@
 {
- "updated": "2026-12-02T08:43:16Z",
+ "updated": "2026-12-03T08:42:49Z",
  "videos": [
-  {
-   "venue": "State Theatre",
-   "title": "O Christmas Tea: A British Comedy",
-   "date": "2026-12-02",
-   "performer": "James & Jamesy",
-   "youtube_id": "-hfptIluoEE",
-   "channel": "James & Jamesy",
-   "channel_url": "https://www.youtube.com/@jamesandjamesy",
-   "note": "\"O Christmas Tea: A British Comedy | James & Jamesy – Official Trailer\". Channel name is exactly the duo's; handle @jamesandjamesy matches their Facebook/Instagram handles linked from the show's site ochristmastea.com (jamesandjamesy.com redirects there); same touring show."
-  },
   {
    "venue": "State Theatre",
    "title": "Christmas With the Celts",
@@ -45,41 +35,6 @@
  "checked": [
   {
    "venue": "Cornell Music",
-   "title": "Midday Music for Organ: Tradition and Experimentation",
-   "date": "2026-12-02"
-  },
-  {
-   "venue": "Brewer's Kitchen & Taproom",
-   "title": "MYSTERY FLIGHT NIGHT",
-   "date": "2026-12-02"
-  },
-  {
-   "venue": "Argos Inn",
-   "title": "Argos Grove: Jazz Trio Performance",
-   "date": "2026-12-02"
-  },
-  {
-   "venue": "K-HOUSE",
-   "title": "OGFF Collaborators Meeting",
-   "date": "2026-12-02"
-  },
-  {
-   "venue": "Hopshire",
-   "title": "Trivia Night!",
-   "date": "2026-12-02"
-  },
-  {
-   "venue": "Cornell Music",
-   "title": "Student Chamber Music Recital",
-   "date": "2026-12-02"
-  },
-  {
-   "venue": "K-HOUSE",
-   "title": "Reggae Underground",
-   "date": "2026-12-02"
-  },
-  {
-   "venue": "Cornell Music",
    "title": "Student Voice Program Recitals",
    "date": "2026-12-03"
   },
@@ -97,11 +52,6 @@
    "venue": "Liquid State Brewing",
    "title": "Karaoke Night with Lil' B!",
    "date": "2026-12-03"
-  },
-  {
-   "venue": "Liquid State Brewing",
-   "title": "Trivia Night w/ Bob Proehl!",
-   "date": "2026-12-02"
   },
   {
    "venue": "K-HOUSE",
@@ -184,11 +134,6 @@
    "date": "2026-12-06"
   },
   {
-   "venue": "Visit Ithaca",
-   "title": "Ithaca College Symphony Orchestra",
-   "date": "2026-12-02"
-  },
-  {
    "venue": "Cornell Music",
    "title": "Cornell Chorus & Glee Club: Lessons & Carols",
    "date": "2026-12-07"
@@ -207,11 +152,6 @@
    "venue": "Cornell Music",
    "title": "2026 Korean Noraebang Contest",
    "date": "2026-12-07"
-  },
-  {
-   "venue": "Misc",
-   "title": "Maytag Virgin (play)",
-   "date": "2026-12-02"
   },
   {
    "venue": "Misc",
@@ -267,11 +207,6 @@
    "venue": "Cornell Music",
    "title": "Student Chamber Music Recital",
    "date": "2026-12-08"
-  },
-  {
-   "venue": "The Cherry Arts",
-   "title": "The Saltonstall Exhibition",
-   "date": "2026-12-02"
   },
   {
    "venue": "Visit Ithaca",
