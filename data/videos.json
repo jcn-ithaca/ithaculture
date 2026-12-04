@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T08:43:10Z",
+ "updated": "2026-12-04T08:47:37Z",
  "videos": [
   {
    "venue": "State Theatre",
@@ -30,6 +30,16 @@
    "channel": "RelapseRecords",
    "channel_url": "https://www.youtube.com/@relapserecords",
    "note": "\"RINGWORM - \"Snake Church\" (Official Music Video)\" on their label Relapse Records' channel. Cleveland metallic hardcore band (James 'Human Furnace' Bulloch); tour listing shows Albany NY Dec 5, fitting this Liquid State hardcore/metal bill Dec 6; oEmbed 200."
+  },
+  {
+   "venue": "Brewer's Kitchen & Taproom",
+   "title": "Rachel Beverly Live — Saturday 12/12",
+   "date": "2026-12-12",
+   "performer": "Rachel Beverly",
+   "youtube_id": "M_qWAQ_gL4Q",
+   "channel": "Rachel Beverly",
+   "channel_url": "https://www.youtube.com/@RachelBeverly",
+   "note": "\"Treacherous - Rachel Beverly (Official Video)\". Channel name is exactly hers and its About says she's an Ithaca, NY singer-songwriter (links rachelbeverlymusic.com), matching her Bandsintown bio (Cortland-bred, Ithaca-based); oEmbed 200."
   }
  ],
  "checked": [
@@ -302,6 +312,26 @@
    "venue": "Liquid State Brewing",
    "title": "Trivia Night w/ Bob Proehl!",
    "date": "2026-12-09"
+  },
+  {
+   "venue": "Hands Four Dancers",
+   "title": "Afternoon of Contras Membership Appreciation Dance",
+   "date": "2026-12-12"
+  },
+  {
+   "venue": "State Theatre",
+   "title": "Ithaca Ballet Presents: The Nutcracker (Saturday 3:00)",
+   "date": "2026-12-12"
+  },
+  {
+   "venue": "K-HOUSE",
+   "title": "Asphodel",
+   "date": "2026-12-12"
+  },
+  {
+   "venue": "K-HOUSE",
+   "title": "DJ Jona",
+   "date": "2026-12-12"
   }
  ]
 }
