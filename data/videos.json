@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T08:47:34Z",
+ "updated": "2026-12-04T08:43:10Z",
  "videos": [
   {
    "venue": "State Theatre",
@@ -33,26 +33,6 @@
   }
  ],
  "checked": [
-  {
-   "venue": "Cornell Music",
-   "title": "Student Voice Program Recitals",
-   "date": "2026-12-03"
-  },
-  {
-   "venue": "Hopshire",
-   "title": "Singer/Songwriter Night by Dan Forsyth",
-   "date": "2026-12-03"
-  },
-  {
-   "venue": "K-HOUSE",
-   "title": "Jones et al. : Jazz Quintet in Room K!",
-   "date": "2026-12-03"
-  },
-  {
-   "venue": "Liquid State Brewing",
-   "title": "Karaoke Night with Lil' B!",
-   "date": "2026-12-03"
-  },
   {
    "venue": "K-HOUSE",
    "title": "Room K Grand Opening",
@@ -114,11 +94,6 @@
    "date": "2026-12-05"
   },
   {
-   "venue": "Table for One Trivia",
-   "title": "Trivia: On Trend/WILD CARD/G'Day, Mate",
-   "date": "2026-12-03"
-  },
-  {
    "venue": "K-HOUSE",
    "title": "Tripwire: Basement Techno All Night",
    "date": "2026-12-05"
@@ -152,16 +127,6 @@
    "venue": "Cornell Music",
    "title": "2026 Korean Noraebang Contest",
    "date": "2026-12-07"
-  },
-  {
-   "venue": "Misc",
-   "title": "Table for One Trivia",
-   "date": "2026-12-03"
-  },
-  {
-   "venue": "Misc",
-   "title": "Jesse Csax (jazz)",
-   "date": "2026-12-03"
   },
   {
    "venue": "Misc",
@@ -207,16 +172,6 @@
    "venue": "Cornell Music",
    "title": "Student Chamber Music Recital",
    "date": "2026-12-08"
-  },
-  {
-   "venue": "Visit Ithaca",
-   "title": "The Rongo Band @ South Hill Cider Community Concert Series",
-   "date": "2026-12-03"
-  },
-  {
-   "venue": "Visit Ithaca",
-   "title": "Vinyl Showcase",
-   "date": "2026-12-03"
   },
   {
    "venue": "K-HOUSE",
@@ -297,6 +252,56 @@
    "venue": "K-HOUSE",
    "title": "Ithaca Music Week (IMW) x IC Boiler Room",
    "date": "2026-12-11"
+  },
+  {
+   "venue": "Misc",
+   "title": "John Simon & Friends, Busking for Justice",
+   "date": "2026-12-04"
+  },
+  {
+   "venue": "Visit Ithaca",
+   "title": "Winter Music Series",
+   "date": "2026-12-04"
+  },
+  {
+   "venue": "Misc",
+   "title": "Maytag Virgin (play)",
+   "date": "2026-12-04"
+  },
+  {
+   "venue": "Misc",
+   "title": "Five at the Door",
+   "date": "2026-12-04"
+  },
+  {
+   "venue": "Misc",
+   "title": "PWHL Opening Weekend Watch Party",
+   "date": "2026-12-05"
+  },
+  {
+   "venue": "Misc",
+   "title": "Maytag Virgin (play)",
+   "date": "2026-12-05"
+  },
+  {
+   "venue": "Misc",
+   "title": "Bug Day, Simple, Six Pound Test, Freeway Art",
+   "date": "2026-12-05"
+  },
+  {
+   "venue": "Misc",
+   "title": "Dr. Stut and Ten2Eleven (techno)",
+   "date": "2026-12-05"
+  },
+  {
+   "venue": "Misc",
+   "title": "Maytag Virgin (play, matinee)",
+   "date": "2026-12-06"
+  },
+  {
+   "venue": "Liquid State Brewing",
+   "title": "Trivia Night w/ Bob Proehl!",
+   "date": "2026-12-09"
   }
  ]
 }
