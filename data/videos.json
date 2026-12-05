@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T08:42:22Z",
+ "updated": "2026-12-05T08:46:37Z",
  "videos": [
   {
    "venue": "State Theatre",
@@ -277,6 +277,26 @@
    "venue": "K-HOUSE",
    "title": "K-HOUSE Holidays",
    "date": "2026-12-12"
+  },
+  {
+   "venue": "The Cherry Arts",
+   "title": "The Saltonstall Exhibition",
+   "date": "2026-12-05"
+  },
+  {
+   "venue": "State Theatre",
+   "title": "Ithaca Ballet Presents: The Nutcracker (Sunday 3:00)",
+   "date": "2026-12-13"
+  },
+  {
+   "venue": "K-HOUSE",
+   "title": "Wise Bones",
+   "date": "2026-12-13"
+  },
+  {
+   "venue": "Liquid State Brewing",
+   "title": "Irish Sessions with Six Mile Craic!",
+   "date": "2026-12-13"
   }
  ]
 }
