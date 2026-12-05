@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T08:47:37Z",
+ "updated": "2026-12-05T08:42:22Z",
  "videos": [
   {
    "venue": "State Theatre",
@@ -43,36 +43,6 @@
   }
  ],
  "checked": [
-  {
-   "venue": "K-HOUSE",
-   "title": "Room K Grand Opening",
-   "date": "2026-12-04"
-  },
-  {
-   "venue": "K-HOUSE",
-   "title": "Ithaca Gallery Night: First Fridays @ K-HOUSE in Room K",
-   "date": "2026-12-04"
-  },
-  {
-   "venue": "Hopshire",
-   "title": "Live Music – The Elderly Brothers",
-   "date": "2026-12-04"
-  },
-  {
-   "venue": "Liquid State Brewing",
-   "title": "'Twas The Night Before Krampus Puppet Open Mic",
-   "date": "2026-12-04"
-  },
-  {
-   "venue": "Cornell Music",
-   "title": "Bjerken Piano Studio Recital",
-   "date": "2026-12-04"
-  },
-  {
-   "venue": "The Cherry Arts",
-   "title": "Fingerlakes Follies",
-   "date": "2026-12-04"
-  },
   {
    "venue": "Cornell Music",
    "title": "Music and Digital Gameplay Concert",
@@ -140,21 +110,6 @@
   },
   {
    "venue": "Misc",
-   "title": "December Gallery Night",
-   "date": "2026-12-04"
-  },
-  {
-   "venue": "Misc",
-   "title": "Metasequoia",
-   "date": "2026-12-04"
-  },
-  {
-   "venue": "Misc",
-   "title": "Colombia Night: Noche de Velitas",
-   "date": "2026-12-04"
-  },
-  {
-   "venue": "Misc",
    "title": "Downtown Ithaca Winter Holiday Bash",
    "date": "2026-12-05"
   },
@@ -182,11 +137,6 @@
    "venue": "Cornell Music",
    "title": "Student Chamber Music Recital",
    "date": "2026-12-08"
-  },
-  {
-   "venue": "K-HOUSE",
-   "title": "The Meadowlark Ribbon Cutting & Community Open House",
-   "date": "2026-12-04"
   },
   {
    "venue": "Cornell Music",
@@ -265,26 +215,6 @@
   },
   {
    "venue": "Misc",
-   "title": "John Simon & Friends, Busking for Justice",
-   "date": "2026-12-04"
-  },
-  {
-   "venue": "Visit Ithaca",
-   "title": "Winter Music Series",
-   "date": "2026-12-04"
-  },
-  {
-   "venue": "Misc",
-   "title": "Maytag Virgin (play)",
-   "date": "2026-12-04"
-  },
-  {
-   "venue": "Misc",
-   "title": "Five at the Door",
-   "date": "2026-12-04"
-  },
-  {
-   "venue": "Misc",
    "title": "PWHL Opening Weekend Watch Party",
    "date": "2026-12-05"
   },
@@ -331,6 +261,21 @@
   {
    "venue": "K-HOUSE",
    "title": "DJ Jona",
+   "date": "2026-12-12"
+  },
+  {
+   "venue": "Visit Ithaca",
+   "title": "Dances of Universal Peace Circle",
+   "date": "2026-12-05"
+  },
+  {
+   "venue": "Argos Inn",
+   "title": "Venissa Santi 3rio: Rosa Pullman: with",
+   "date": "2026-12-10"
+  },
+  {
+   "venue": "K-HOUSE",
+   "title": "K-HOUSE Holidays",
    "date": "2026-12-12"
   }
  ]
