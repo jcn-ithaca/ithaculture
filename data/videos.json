@@ -1,16 +1,6 @@
 {
- "updated": "2026-12-05T08:46:37Z",
+ "updated": "2026-12-06T08:42:25Z",
  "videos": [
-  {
-   "venue": "State Theatre",
-   "title": "Christmas With the Celts",
-   "date": "2026-12-05",
-   "performer": "The Celts",
-   "youtube_id": "7SK29EnYq7k",
-   "channel": "THE CELTS",
-   "channel_url": "https://www.youtube.com/@TheCeltsMusic",
-   "note": "\"Christmas with The Celts\". Channel name is exactly the band's (Nashville-based, led by Ric Blair) and its uploads are this touring holiday show (also \"2021 Christmas with the Celts tour\"); oEmbed 200."
-  },
   {
    "venue": "State Theatre",
    "title": "Béla Fleck: My Bluegrass Heart",
@@ -45,41 +35,6 @@
  "checked": [
   {
    "venue": "Cornell Music",
-   "title": "Music and Digital Gameplay Concert",
-   "date": "2026-12-05"
-  },
-  {
-   "venue": "Liquid State Brewing",
-   "title": "KRAMPUSNACHT 2026!!!",
-   "date": "2026-12-05"
-  },
-  {
-   "venue": "Brewer's Kitchen & Taproom",
-   "title": "Adam Parker Live — Saturday 12/5",
-   "date": "2026-12-05"
-  },
-  {
-   "venue": "Hangar Theatre",
-   "title": "The Hangar Hobnob",
-   "date": "2026-12-05"
-  },
-  {
-   "venue": "Cornell Music",
-   "title": "Cornell Wind Symphony Concert",
-   "date": "2026-12-05"
-  },
-  {
-   "venue": "The Cherry Arts",
-   "title": "Fingerlakes Follies",
-   "date": "2026-12-05"
-  },
-  {
-   "venue": "K-HOUSE",
-   "title": "Tripwire: Basement Techno All Night",
-   "date": "2026-12-05"
-  },
-  {
-   "venue": "Cornell Music",
    "title": "Cornell Jazz Combo Showcase",
    "date": "2026-12-06"
   },
@@ -107,21 +62,6 @@
    "venue": "Cornell Music",
    "title": "2026 Korean Noraebang Contest",
    "date": "2026-12-07"
-  },
-  {
-   "venue": "Misc",
-   "title": "Downtown Ithaca Winter Holiday Bash",
-   "date": "2026-12-05"
-  },
-  {
-   "venue": "Misc",
-   "title": "Prohibition Walking Tour: Repeal Day Edition",
-   "date": "2026-12-05"
-  },
-  {
-   "venue": "Misc",
-   "title": "The Analogue Sons (dub)",
-   "date": "2026-12-05"
   },
   {
    "venue": "Brewer's Kitchen & Taproom",
@@ -215,26 +155,6 @@
   },
   {
    "venue": "Misc",
-   "title": "PWHL Opening Weekend Watch Party",
-   "date": "2026-12-05"
-  },
-  {
-   "venue": "Misc",
-   "title": "Maytag Virgin (play)",
-   "date": "2026-12-05"
-  },
-  {
-   "venue": "Misc",
-   "title": "Bug Day, Simple, Six Pound Test, Freeway Art",
-   "date": "2026-12-05"
-  },
-  {
-   "venue": "Misc",
-   "title": "Dr. Stut and Ten2Eleven (techno)",
-   "date": "2026-12-05"
-  },
-  {
-   "venue": "Misc",
    "title": "Maytag Virgin (play, matinee)",
    "date": "2026-12-06"
   },
@@ -264,11 +184,6 @@
    "date": "2026-12-12"
   },
   {
-   "venue": "Visit Ithaca",
-   "title": "Dances of Universal Peace Circle",
-   "date": "2026-12-05"
-  },
-  {
    "venue": "Argos Inn",
    "title": "Venissa Santi 3rio: Rosa Pullman: with",
    "date": "2026-12-10"
@@ -277,11 +192,6 @@
    "venue": "K-HOUSE",
    "title": "K-HOUSE Holidays",
    "date": "2026-12-12"
-  },
-  {
-   "venue": "The Cherry Arts",
-   "title": "The Saltonstall Exhibition",
-   "date": "2026-12-05"
   },
   {
    "venue": "State Theatre",
