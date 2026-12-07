@@ -1,26 +1,6 @@
 {
- "updated": "2026-12-06T08:42:25Z",
+ "updated": "2026-12-07T08:42:14Z",
  "videos": [
-  {
-   "venue": "State Theatre",
-   "title": "Béla Fleck: My Bluegrass Heart",
-   "date": "2026-12-06",
-   "performer": "Béla Fleck",
-   "youtube_id": "3fxFP7i-R_4",
-   "channel": "BelaFleckVEVO",
-   "channel_url": "https://www.youtube.com/@BelaFleckVEVO",
-   "note": "\"Béla Fleck - Strider - Live Heart (feat. Sierra Hull & Molly Tuttle)\"; official BelaFleckVEVO channel (VEVO), live bluegrass clip matching the My Bluegrass Heart tour."
-  },
-  {
-   "venue": "Liquid State Brewing",
-   "title": "Ringworm w/ Praun, No End & Necrotize",
-   "date": "2026-12-06",
-   "performer": "Ringworm",
-   "youtube_id": "cAUpjakUckE",
-   "channel": "RelapseRecords",
-   "channel_url": "https://www.youtube.com/@relapserecords",
-   "note": "\"RINGWORM - \"Snake Church\" (Official Music Video)\" on their label Relapse Records' channel. Cleveland metallic hardcore band (James 'Human Furnace' Bulloch); tour listing shows Albany NY Dec 5, fitting this Liquid State hardcore/metal bill Dec 6; oEmbed 200."
-  },
   {
    "venue": "Brewer's Kitchen & Taproom",
    "title": "Rachel Beverly Live — Saturday 12/12",
@@ -33,16 +13,6 @@
   }
  ],
  "checked": [
-  {
-   "venue": "Cornell Music",
-   "title": "Cornell Jazz Combo Showcase",
-   "date": "2026-12-06"
-  },
-  {
-   "venue": "Cornell Music",
-   "title": "Cornell Chorus & Glee Club: Lessons & Carols",
-   "date": "2026-12-06"
-  },
   {
    "venue": "Cornell Music",
    "title": "Cornell Chorus & Glee Club: Lessons & Carols",
@@ -154,11 +124,6 @@
    "date": "2026-12-11"
   },
   {
-   "venue": "Misc",
-   "title": "Maytag Virgin (play, matinee)",
-   "date": "2026-12-06"
-  },
-  {
    "venue": "Liquid State Brewing",
    "title": "Trivia Night w/ Bob Proehl!",
    "date": "2026-12-09"
@@ -207,6 +172,26 @@
    "venue": "Liquid State Brewing",
    "title": "Irish Sessions with Six Mile Craic!",
    "date": "2026-12-13"
+  },
+  {
+   "venue": "Visit Ithaca",
+   "title": "Diction Recital",
+   "date": "2026-12-07"
+  },
+  {
+   "venue": "Visit Ithaca",
+   "title": "Ithaca College Campus Band and Sinfonietta",
+   "date": "2026-12-07"
+  },
+  {
+   "venue": "K-HOUSE",
+   "title": "No Plans This Wknd with DJ Jona",
+   "date": "2026-12-12"
+  },
+  {
+   "venue": "Liquid State Brewing",
+   "title": "Comedy Open Mic!",
+   "date": "2026-12-14"
   }
  ]
 }
