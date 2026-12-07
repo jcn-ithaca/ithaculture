@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T08:42:14Z",
+ "updated": "2026-12-07T08:46:10Z",
  "videos": [
   {
    "venue": "Brewer's Kitchen & Taproom",
@@ -10,6 +10,16 @@
    "channel": "Rachel Beverly",
    "channel_url": "https://www.youtube.com/@RachelBeverly",
    "note": "\"Treacherous - Rachel Beverly (Official Video)\". Channel name is exactly hers and its About says she's an Ithaca, NY singer-songwriter (links rachelbeverlymusic.com), matching her Bandsintown bio (Cortland-bred, Ithaca-based); oEmbed 200."
+  },
+  {
+   "venue": "Liquid State Brewing",
+   "title": "Mosaic Foundation w/ DJ Ziggy",
+   "date": "2026-12-12",
+   "performer": "Mosaic Foundation",
+   "youtube_id": "wDH1v7lH31w",
+   "channel": "Mosaic Foundation",
+   "channel_url": "https://www.youtube.com/@mosaicfoundation2",
+   "note": "\"Mosaic Foundation - Promo Video\". Channel name is exactly the band's and its keywords (reggae, dub, Rochester, Ithaca, Yao Foli/Chacha) match the Rochester NY nine-piece roots reggae band (Sonicbids) that regularly plays Ithaca; oEmbed 200."
   }
  ],
  "checked": [
@@ -192,6 +202,11 @@
    "venue": "Liquid State Brewing",
    "title": "Comedy Open Mic!",
    "date": "2026-12-14"
+  },
+  {
+   "venue": "Visit Ithaca",
+   "title": "MADD DADDY @ South Hill Cider",
+   "date": "2026-12-10"
   }
  ]
 }
