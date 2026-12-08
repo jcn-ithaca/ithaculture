@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T08:46:10Z",
+ "updated": "2026-12-08T08:44:02Z",
  "videos": [
   {
    "venue": "Brewer's Kitchen & Taproom",
@@ -20,29 +20,39 @@
    "channel": "Mosaic Foundation",
    "channel_url": "https://www.youtube.com/@mosaicfoundation2",
    "note": "\"Mosaic Foundation - Promo Video\". Channel name is exactly the band's and its keywords (reggae, dub, Rochester, Ithaca, Yao Foli/Chacha) match the Rochester NY nine-piece roots reggae band (Sonicbids) that regularly plays Ithaca; oEmbed 200."
+  },
+  {
+   "venue": "Misc",
+   "title": "A Celtic Christmas: Doyle, Ryan & McAuley",
+   "date": "2026-12-10",
+   "performer": "John Doyle",
+   "youtube_id": "3ni_FyZMhls",
+   "channel": "John Doyle - Topic",
+   "channel_url": "https://www.youtube.com/channel/UCmURszPnSv7z9wDdJ3mlTqg",
+   "note": "\"The Path of Stones (Song)\": YouTube's auto-generated official-audio channel for his 2011 album The Path of Stones. johndoylemusic.com promotes this exact Irish Christmas trio tour with Cathie Ryan and Mick McAuley; oEmbed 200."
+  },
+  {
+   "venue": "Misc",
+   "title": "Burns and Kristy Band Holiday Concert",
+   "date": "2026-12-12",
+   "performer": "Burns and Kristy Band",
+   "youtube_id": "ARrEtJsx-2s",
+   "channel": "burnsandkristy",
+   "channel_url": "https://www.youtube.com/@burnsandkristy",
+   "note": "\"The Burns and Kristy Band '12 Days of Ithaca Christmas' Live\". Channel name is exactly the act's, and it also uploaded their official music video \"All My Tears\". Ithaca holiday song fits this Ithaca folk band (Porchfest, GrassRoots); oEmbed 200."
+  },
+  {
+   "venue": "Misc",
+   "title": "Rose & The Bros Holiday Dance Party",
+   "date": "2026-12-13",
+   "performer": "Rose & The Bros",
+   "youtube_id": "89wiUyAazvY",
+   "channel": "Rosie Newton",
+   "channel_url": "https://www.youtube.com/@rosieplutonium",
+   "note": "\"Something About The Song, Rose & The Bros\". roseandthebros.com embeds this video and lists the Dec 13 Bike Bar Holiday Dance Party. The channel belongs to bandleader Rosie Newton (Ithaca-area zydeco/Cajun band); oEmbed 200."
   }
  ],
  "checked": [
-  {
-   "venue": "Cornell Music",
-   "title": "Cornell Chorus & Glee Club: Lessons & Carols",
-   "date": "2026-12-07"
-  },
-  {
-   "venue": "Liquid State Brewing",
-   "title": "Old Time Jam",
-   "date": "2026-12-07"
-  },
-  {
-   "venue": "K-HOUSE",
-   "title": "Poetry & Prose - Open Mic Night at Room K",
-   "date": "2026-12-07"
-  },
-  {
-   "venue": "Cornell Music",
-   "title": "2026 Korean Noraebang Contest",
-   "date": "2026-12-07"
-  },
   {
    "venue": "Brewer's Kitchen & Taproom",
    "title": "DJ Bingo-Every Tuesday",
@@ -184,16 +194,6 @@
    "date": "2026-12-13"
   },
   {
-   "venue": "Visit Ithaca",
-   "title": "Diction Recital",
-   "date": "2026-12-07"
-  },
-  {
-   "venue": "Visit Ithaca",
-   "title": "Ithaca College Campus Band and Sinfonietta",
-   "date": "2026-12-07"
-  },
-  {
    "venue": "K-HOUSE",
    "title": "No Plans This Wknd with DJ Jona",
    "date": "2026-12-12"
@@ -207,6 +207,171 @@
    "venue": "Visit Ithaca",
    "title": "MADD DADDY @ South Hill Cider",
    "date": "2026-12-10"
+  },
+  {
+   "venue": "Misc",
+   "title": "Table for One Trivia",
+   "date": "2026-12-08"
+  },
+  {
+   "venue": "Table for One Trivia",
+   "title": "Trivia: Theoretically/MUSIC/Whips and Chains",
+   "date": "2026-12-08"
+  },
+  {
+   "venue": "Misc",
+   "title": "Trivia",
+   "date": "2026-12-08"
+  },
+  {
+   "venue": "Misc",
+   "title": "Hidden Treasure Benefit Concert, Elisa & Friends",
+   "date": "2026-12-08"
+  },
+  {
+   "venue": "Misc",
+   "title": "October 7: The Play",
+   "date": "2026-12-08"
+  },
+  {
+   "venue": "Misc",
+   "title": "Suzanne's Irish Session",
+   "date": "2026-12-08"
+  },
+  {
+   "venue": "Misc",
+   "title": "Afro-Cuban Dance Class with live drumming",
+   "date": "2026-12-08"
+  },
+  {
+   "venue": "Misc",
+   "title": "Tuesday Trivia",
+   "date": "2026-12-08"
+  },
+  {
+   "venue": "Misc",
+   "title": "Student Film Screening",
+   "date": "2026-12-09"
+  },
+  {
+   "venue": "Misc",
+   "title": "Maytag Virgin (play)",
+   "date": "2026-12-09"
+  },
+  {
+   "venue": "Misc",
+   "title": "Open Mic",
+   "date": "2026-12-09"
+  },
+  {
+   "venue": "Misc",
+   "title": "Maytag Virgin (play)",
+   "date": "2026-12-10"
+  },
+  {
+   "venue": "Misc",
+   "title": "Holiday Read of A Christmas Carol",
+   "date": "2026-12-10"
+  },
+  {
+   "venue": "Misc",
+   "title": "Table for One Trivia",
+   "date": "2026-12-10"
+  },
+  {
+   "venue": "Table for One Trivia",
+   "title": "Trivia: Theoretically/MUSIC/Whips and Chains",
+   "date": "2026-12-10"
+  },
+  {
+   "venue": "Misc",
+   "title": "Maytag Virgin (play) (7pm)",
+   "date": "2026-12-10"
+  },
+  {
+   "venue": "Misc",
+   "title": "A Christmas Cocktail Carol",
+   "date": "2026-12-11"
+  },
+  {
+   "venue": "Misc",
+   "title": "Maytag Virgin (play)",
+   "date": "2026-12-11"
+  },
+  {
+   "venue": "Misc",
+   "title": "Contra Dance",
+   "date": "2026-12-12"
+  },
+  {
+   "venue": "Misc",
+   "title": "VOICES Multicultural Chorus",
+   "date": "2026-12-12"
+  },
+  {
+   "venue": "Misc",
+   "title": "A Christmas Cocktail Carol",
+   "date": "2026-12-12"
+  },
+  {
+   "venue": "Misc",
+   "title": "Saltonstall Exhibition Closing Reception",
+   "date": "2026-12-12"
+  },
+  {
+   "venue": "Misc",
+   "title": "Glee Bingo Night",
+   "date": "2026-12-12"
+  },
+  {
+   "venue": "Misc",
+   "title": "Guapea Nights Latin Dance Social with DJ DUDO",
+   "date": "2026-12-12"
+  },
+  {
+   "venue": "Misc",
+   "title": "Maytag Virgin (play)",
+   "date": "2026-12-12"
+  },
+  {
+   "venue": "Misc",
+   "title": "LCA Holiday Fiesta",
+   "date": "2026-12-12"
+  },
+  {
+   "venue": "Misc",
+   "title": "A Christmas Cocktail Carol (8pm)",
+   "date": "2026-12-12"
+  },
+  {
+   "venue": "Misc",
+   "title": "Goth Night with DJ Law & DJ Rob Haze",
+   "date": "2026-12-12"
+  },
+  {
+   "venue": "Misc",
+   "title": "Maytag Virgin (play, matinee)",
+   "date": "2026-12-13"
+  },
+  {
+   "venue": "Misc",
+   "title": "Puppet Plays: miniature theater & live music",
+   "date": "2026-12-13"
+  },
+  {
+   "venue": "K-HOUSE",
+   "title": "Moment of Truth Monthly Open Mic",
+   "date": "2026-12-15"
+  },
+  {
+   "venue": "Brewer's Kitchen & Taproom",
+   "title": "DJ Bingo-Every Tuesday",
+   "date": "2026-12-15"
+  },
+  {
+   "venue": "Liquid State Brewing",
+   "title": "Story House Ithaca Presents: Presentation Night",
+   "date": "2026-12-15"
   }
  ]
 }
