@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T08:44:02Z",
+ "updated": "2026-12-09T08:42:27Z",
  "videos": [
   {
    "venue": "Brewer's Kitchen & Taproom",
@@ -53,21 +53,6 @@
   }
  ],
  "checked": [
-  {
-   "venue": "Brewer's Kitchen & Taproom",
-   "title": "DJ Bingo-Every Tuesday",
-   "date": "2026-12-08"
-  },
-  {
-   "venue": "K-HOUSE",
-   "title": "EZ Listening",
-   "date": "2026-12-08"
-  },
-  {
-   "venue": "Cornell Music",
-   "title": "Student Chamber Music Recital",
-   "date": "2026-12-08"
-  },
   {
    "venue": "Cornell Music",
    "title": "Holiday Swing Dance",
@@ -210,46 +195,6 @@
   },
   {
    "venue": "Misc",
-   "title": "Table for One Trivia",
-   "date": "2026-12-08"
-  },
-  {
-   "venue": "Table for One Trivia",
-   "title": "Trivia: Theoretically/MUSIC/Whips and Chains",
-   "date": "2026-12-08"
-  },
-  {
-   "venue": "Misc",
-   "title": "Trivia",
-   "date": "2026-12-08"
-  },
-  {
-   "venue": "Misc",
-   "title": "Hidden Treasure Benefit Concert, Elisa & Friends",
-   "date": "2026-12-08"
-  },
-  {
-   "venue": "Misc",
-   "title": "October 7: The Play",
-   "date": "2026-12-08"
-  },
-  {
-   "venue": "Misc",
-   "title": "Suzanne's Irish Session",
-   "date": "2026-12-08"
-  },
-  {
-   "venue": "Misc",
-   "title": "Afro-Cuban Dance Class with live drumming",
-   "date": "2026-12-08"
-  },
-  {
-   "venue": "Misc",
-   "title": "Tuesday Trivia",
-   "date": "2026-12-08"
-  },
-  {
-   "venue": "Misc",
    "title": "Student Film Screening",
    "date": "2026-12-09"
   },
@@ -377,6 +322,31 @@
    "venue": "Visit Ithaca",
    "title": "Vinyl Showcase",
    "date": "2026-12-10"
+  },
+  {
+   "venue": "K-HOUSE",
+   "title": "Pleasure Dome, Chimes of Bayonets, Del Paxton",
+   "date": "2026-12-10"
+  },
+  {
+   "venue": "Brewer's Kitchen & Taproom",
+   "title": "MYSTERY FLIGHT NIGHT",
+   "date": "2026-12-16"
+  },
+  {
+   "venue": "Argos Inn",
+   "title": "Argos Grove: Jazz Trio Performance",
+   "date": "2026-12-16"
+  },
+  {
+   "venue": "Hopshire",
+   "title": "Trivia Night!",
+   "date": "2026-12-16"
+  },
+  {
+   "venue": "K-HOUSE",
+   "title": "Reggae Underground",
+   "date": "2026-12-16"
   }
  ]
 }
