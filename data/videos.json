@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T08:42:27Z",
+ "updated": "2026-12-09T08:50:44Z",
  "videos": [
   {
    "venue": "Brewer's Kitchen & Taproom",
@@ -50,6 +50,16 @@
    "channel": "Rosie Newton",
    "channel_url": "https://www.youtube.com/@rosieplutonium",
    "note": "\"Something About The Song, Rose & The Bros\". roseandthebros.com embeds this video and lists the Dec 13 Bike Bar Holiday Dance Party. The channel belongs to bandleader Rosie Newton (Ithaca-area zydeco/Cajun band); oEmbed 200."
+  },
+  {
+   "venue": "Visit Ithaca",
+   "title": "Jeremiah Craig live at La Tourelle",
+   "date": "2026-12-11",
+   "performer": "Jeremiah Craig",
+   "youtube_id": "Xkn0pnbWpF0",
+   "channel": "Jeremiah Craig",
+   "channel_url": "https://www.youtube.com/@JeremiahCraig",
+   "note": "\"Busy My Spade - Jeremiah Craig [Official Music Video]\"; jeremiahcraig.com (Ithaca folk balladeer) links youtube.com/c/jeremiahcraig, which is @JeremiahCraig (UCpsQAi8LBB4Ibd7KTpWSqJA)."
   }
  ],
  "checked": [
@@ -347,6 +357,21 @@
    "venue": "K-HOUSE",
    "title": "Reggae Underground",
    "date": "2026-12-16"
+  },
+  {
+   "venue": "The Cherry Arts",
+   "title": "The Saltonstall Exhibition",
+   "date": "2026-12-09"
+  },
+  {
+   "venue": "Visit Ithaca",
+   "title": "Ithaca Concert Band - Free Holiday Concert!",
+   "date": "2026-12-11"
+  },
+  {
+   "venue": "K-HOUSE",
+   "title": "Wise Bones, Bobby Duvet, Andrew Anderson Frankel",
+   "date": "2026-12-13"
   }
  ]
 }
