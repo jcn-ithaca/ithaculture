@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T08:50:44Z",
+ "updated": "2026-12-10T08:42:38Z",
  "videos": [
   {
    "venue": "Brewer's Kitchen & Taproom",
@@ -60,34 +60,19 @@
    "channel": "Jeremiah Craig",
    "channel_url": "https://www.youtube.com/@JeremiahCraig",
    "note": "\"Busy My Spade - Jeremiah Craig [Official Music Video]\"; jeremiahcraig.com (Ithaca folk balladeer) links youtube.com/c/jeremiahcraig, which is @JeremiahCraig (UCpsQAi8LBB4Ibd7KTpWSqJA)."
+  },
+  {
+   "venue": "State Theatre",
+   "title": "Gillian Welch & David Rawlings Play Grateful Dead Acoustic Reckoning",
+   "date": "2026-12-17",
+   "performer": "Gillian Welch & David Rawlings",
+   "youtube_id": "r7LPhf0zk-o",
+   "channel": "Acony Records",
+   "channel_url": "https://www.youtube.com/@aconyrecords",
+   "note": "\"Gillian Welch & David Rawlings - Empty Trainload Of Sky\"; uploaded by Acony Records, the label Welch and Rawlings founded in 2001 (per aconyrecords.com about page)."
   }
  ],
  "checked": [
-  {
-   "venue": "Cornell Music",
-   "title": "Holiday Swing Dance",
-   "date": "2026-12-09"
-  },
-  {
-   "venue": "Brewer's Kitchen & Taproom",
-   "title": "MYSTERY FLIGHT NIGHT",
-   "date": "2026-12-09"
-  },
-  {
-   "venue": "Argos Inn",
-   "title": "Argos Grove: Jazz Trio Performance",
-   "date": "2026-12-09"
-  },
-  {
-   "venue": "Hopshire",
-   "title": "Trivia Night!",
-   "date": "2026-12-09"
-  },
-  {
-   "venue": "K-HOUSE",
-   "title": "Reggae Underground",
-   "date": "2026-12-09"
-  },
   {
    "venue": "Cornell Music",
    "title": "Cornell Concerto Competition Finals",
@@ -137,11 +122,6 @@
    "venue": "K-HOUSE",
    "title": "Ithaca Music Week (IMW) x IC Boiler Room",
    "date": "2026-12-11"
-  },
-  {
-   "venue": "Liquid State Brewing",
-   "title": "Trivia Night w/ Bob Proehl!",
-   "date": "2026-12-09"
   },
   {
    "venue": "Hands Four Dancers",
@@ -202,21 +182,6 @@
    "venue": "Visit Ithaca",
    "title": "MADD DADDY @ South Hill Cider",
    "date": "2026-12-10"
-  },
-  {
-   "venue": "Misc",
-   "title": "Student Film Screening",
-   "date": "2026-12-09"
-  },
-  {
-   "venue": "Misc",
-   "title": "Maytag Virgin (play)",
-   "date": "2026-12-09"
-  },
-  {
-   "venue": "Misc",
-   "title": "Open Mic",
-   "date": "2026-12-09"
   },
   {
    "venue": "Misc",
@@ -359,11 +324,6 @@
    "date": "2026-12-16"
   },
   {
-   "venue": "The Cherry Arts",
-   "title": "The Saltonstall Exhibition",
-   "date": "2026-12-09"
-  },
-  {
    "venue": "Visit Ithaca",
    "title": "Ithaca Concert Band - Free Holiday Concert!",
    "date": "2026-12-11"
@@ -372,6 +332,16 @@
    "venue": "K-HOUSE",
    "title": "Wise Bones, Bobby Duvet, Andrew Anderson Frankel",
    "date": "2026-12-13"
+  },
+  {
+   "venue": "Hopshire",
+   "title": "Science & Suds",
+   "date": "2026-12-17"
+  },
+  {
+   "venue": "Argos Inn",
+   "title": "Whistlin' Dyl: & Spice Rack",
+   "date": "2026-12-17"
   }
  ]
 }
