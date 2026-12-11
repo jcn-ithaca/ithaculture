@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T08:42:38Z",
+ "updated": "2026-12-11T08:43:07Z",
  "videos": [
   {
    "venue": "Brewer's Kitchen & Taproom",
@@ -20,16 +20,6 @@
    "channel": "Mosaic Foundation",
    "channel_url": "https://www.youtube.com/@mosaicfoundation2",
    "note": "\"Mosaic Foundation - Promo Video\". Channel name is exactly the band's and its keywords (reggae, dub, Rochester, Ithaca, Yao Foli/Chacha) match the Rochester NY nine-piece roots reggae band (Sonicbids) that regularly plays Ithaca; oEmbed 200."
-  },
-  {
-   "venue": "Misc",
-   "title": "A Celtic Christmas: Doyle, Ryan & McAuley",
-   "date": "2026-12-10",
-   "performer": "John Doyle",
-   "youtube_id": "3ni_FyZMhls",
-   "channel": "John Doyle - Topic",
-   "channel_url": "https://www.youtube.com/channel/UCmURszPnSv7z9wDdJ3mlTqg",
-   "note": "\"The Path of Stones (Song)\": YouTube's auto-generated official-audio channel for his 2011 album The Path of Stones. johndoylemusic.com promotes this exact Irish Christmas trio tour with Cathie Ryan and Mick McAuley; oEmbed 200."
   },
   {
    "venue": "Misc",
@@ -73,26 +63,6 @@
   }
  ],
  "checked": [
-  {
-   "venue": "Cornell Music",
-   "title": "Cornell Concerto Competition Finals",
-   "date": "2026-12-10"
-  },
-  {
-   "venue": "K-HOUSE",
-   "title": "Kevin Dossinger",
-   "date": "2026-12-10"
-  },
-  {
-   "venue": "Liquid State Brewing",
-   "title": "Astronomy On Tap!",
-   "date": "2026-12-10"
-  },
-  {
-   "venue": "Argos Inn",
-   "title": "Venissa Santi 3rio with Rosa Pullman",
-   "date": "2026-12-10"
-  },
   {
    "venue": "Hopshire",
    "title": "Live Music – Notorious Stringbusters",
@@ -144,11 +114,6 @@
    "date": "2026-12-12"
   },
   {
-   "venue": "Argos Inn",
-   "title": "Venissa Santi 3rio: Rosa Pullman: with",
-   "date": "2026-12-10"
-  },
-  {
    "venue": "K-HOUSE",
    "title": "K-HOUSE Holidays",
    "date": "2026-12-12"
@@ -177,36 +142,6 @@
    "venue": "Liquid State Brewing",
    "title": "Comedy Open Mic!",
    "date": "2026-12-14"
-  },
-  {
-   "venue": "Visit Ithaca",
-   "title": "MADD DADDY @ South Hill Cider",
-   "date": "2026-12-10"
-  },
-  {
-   "venue": "Misc",
-   "title": "Maytag Virgin (play)",
-   "date": "2026-12-10"
-  },
-  {
-   "venue": "Misc",
-   "title": "Holiday Read of A Christmas Carol",
-   "date": "2026-12-10"
-  },
-  {
-   "venue": "Misc",
-   "title": "Table for One Trivia",
-   "date": "2026-12-10"
-  },
-  {
-   "venue": "Table for One Trivia",
-   "title": "Trivia: Theoretically/MUSIC/Whips and Chains",
-   "date": "2026-12-10"
-  },
-  {
-   "venue": "Misc",
-   "title": "Maytag Virgin (play) (7pm)",
-   "date": "2026-12-10"
   },
   {
    "venue": "Misc",
@@ -294,16 +229,6 @@
    "date": "2026-12-15"
   },
   {
-   "venue": "Visit Ithaca",
-   "title": "Vinyl Showcase",
-   "date": "2026-12-10"
-  },
-  {
-   "venue": "K-HOUSE",
-   "title": "Pleasure Dome, Chimes of Bayonets, Del Paxton",
-   "date": "2026-12-10"
-  },
-  {
    "venue": "Brewer's Kitchen & Taproom",
    "title": "MYSTERY FLIGHT NIGHT",
    "date": "2026-12-16"
@@ -357,6 +282,66 @@
    "venue": "Visit Ithaca",
    "title": "Madd Daddy at Garrett's Brewing Company",
    "date": "2026-12-11"
+  },
+  {
+   "venue": "Misc",
+   "title": "December Poetry Open Mic",
+   "date": "2026-12-11"
+  },
+  {
+   "venue": "Misc",
+   "title": "Singing Notes and Slinging Jokes: Christmas Edition",
+   "date": "2026-12-11"
+  },
+  {
+   "venue": "Misc",
+   "title": "Fugly Sweater Latin Holiday Party with DJ Michael Luis",
+   "date": "2026-12-11"
+  },
+  {
+   "venue": "Misc",
+   "title": "Head Nod: DJs ha-MEEN & Tuggle (hip hop)",
+   "date": "2026-12-11"
+  },
+  {
+   "venue": "Misc",
+   "title": "Pipe Dream / Asphodel / Wise Bones",
+   "date": "2026-12-12"
+  },
+  {
+   "venue": "Misc",
+   "title": "DJs Hot Cole / Deep Sea Siren / Heathen Sinford",
+   "date": "2026-12-12"
+  },
+  {
+   "venue": "K-HOUSE",
+   "title": "Súper Madame Album Release Party",
+   "date": "2026-12-14"
+  },
+  {
+   "venue": "Liquid State Brewing",
+   "title": "TRAMPOLINE: What The F*@# Just Happened?",
+   "date": "2026-12-17"
+  },
+  {
+   "venue": "Brewer's Kitchen & Taproom",
+   "title": "HOLIDAY BEER TAP TAKEOVER- 12/18 & 12/19",
+   "date": "2026-12-18"
+  },
+  {
+   "venue": "Hopshire",
+   "title": "Live Music – The Walsh Family & Friends Holiday Show",
+   "date": "2026-12-18"
+  },
+  {
+   "venue": "Liquid State Brewing",
+   "title": "Max Childs Holiday Special",
+   "date": "2026-12-18"
+  },
+  {
+   "venue": "Hangar Theatre",
+   "title": "The Downtown Men",
+   "date": "2026-12-18"
   }
  ]
 }
