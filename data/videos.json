@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T08:43:07Z",
+ "updated": "2026-12-12T08:42:48Z",
  "videos": [
   {
    "venue": "Brewer's Kitchen & Taproom",
@@ -42,16 +42,6 @@
    "note": "\"Something About The Song, Rose & The Bros\". roseandthebros.com embeds this video and lists the Dec 13 Bike Bar Holiday Dance Party. The channel belongs to bandleader Rosie Newton (Ithaca-area zydeco/Cajun band); oEmbed 200."
   },
   {
-   "venue": "Visit Ithaca",
-   "title": "Jeremiah Craig live at La Tourelle",
-   "date": "2026-12-11",
-   "performer": "Jeremiah Craig",
-   "youtube_id": "Xkn0pnbWpF0",
-   "channel": "Jeremiah Craig",
-   "channel_url": "https://www.youtube.com/@JeremiahCraig",
-   "note": "\"Busy My Spade - Jeremiah Craig [Official Music Video]\"; jeremiahcraig.com (Ithaca folk balladeer) links youtube.com/c/jeremiahcraig, which is @JeremiahCraig (UCpsQAi8LBB4Ibd7KTpWSqJA)."
-  },
-  {
    "venue": "State Theatre",
    "title": "Gillian Welch & David Rawlings Play Grateful Dead Acoustic Reckoning",
    "date": "2026-12-17",
@@ -63,36 +53,6 @@
   }
  ],
  "checked": [
-  {
-   "venue": "Hopshire",
-   "title": "Live Music – Notorious Stringbusters",
-   "date": "2026-12-11"
-  },
-  {
-   "venue": "K-HOUSE",
-   "title": "Swingin' In A Winter Wonderland",
-   "date": "2026-12-11"
-  },
-  {
-   "venue": "Liquid State Brewing",
-   "title": "Nectar Presents: Phestivus 6!",
-   "date": "2026-12-11"
-  },
-  {
-   "venue": "Cornell Music",
-   "title": "Ariel Mo, piano",
-   "date": "2026-12-11"
-  },
-  {
-   "venue": "State Theatre",
-   "title": "Ithaca Ballet Presents: The Nutcracker (Friday 7:30)",
-   "date": "2026-12-11"
-  },
-  {
-   "venue": "K-HOUSE",
-   "title": "Ithaca Music Week (IMW) x IC Boiler Room",
-   "date": "2026-12-11"
-  },
   {
    "venue": "Hands Four Dancers",
    "title": "Afternoon of Contras Membership Appreciation Dance",
@@ -142,16 +102,6 @@
    "venue": "Liquid State Brewing",
    "title": "Comedy Open Mic!",
    "date": "2026-12-14"
-  },
-  {
-   "venue": "Misc",
-   "title": "A Christmas Cocktail Carol",
-   "date": "2026-12-11"
-  },
-  {
-   "venue": "Misc",
-   "title": "Maytag Virgin (play)",
-   "date": "2026-12-11"
   },
   {
    "venue": "Misc",
@@ -249,11 +199,6 @@
    "date": "2026-12-16"
   },
   {
-   "venue": "Visit Ithaca",
-   "title": "Ithaca Concert Band - Free Holiday Concert!",
-   "date": "2026-12-11"
-  },
-  {
    "venue": "K-HOUSE",
    "title": "Wise Bones, Bobby Duvet, Andrew Anderson Frankel",
    "date": "2026-12-13"
@@ -272,36 +217,6 @@
    "venue": "Liquid State Brewing",
    "title": "Trivia Night w/ Bob Proehl!",
    "date": "2026-12-16"
-  },
-  {
-   "venue": "Visit Ithaca",
-   "title": "Winter Music Series",
-   "date": "2026-12-11"
-  },
-  {
-   "venue": "Visit Ithaca",
-   "title": "Madd Daddy at Garrett's Brewing Company",
-   "date": "2026-12-11"
-  },
-  {
-   "venue": "Misc",
-   "title": "December Poetry Open Mic",
-   "date": "2026-12-11"
-  },
-  {
-   "venue": "Misc",
-   "title": "Singing Notes and Slinging Jokes: Christmas Edition",
-   "date": "2026-12-11"
-  },
-  {
-   "venue": "Misc",
-   "title": "Fugly Sweater Latin Holiday Party with DJ Michael Luis",
-   "date": "2026-12-11"
-  },
-  {
-   "venue": "Misc",
-   "title": "Head Nod: DJs ha-MEEN & Tuggle (hip hop)",
-   "date": "2026-12-11"
   },
   {
    "venue": "Misc",
@@ -342,6 +257,41 @@
    "venue": "Hangar Theatre",
    "title": "The Downtown Men",
    "date": "2026-12-18"
+  },
+  {
+   "venue": "Argos Inn",
+   "title": "Cast Iron Cowboys",
+   "date": "2026-12-19"
+  },
+  {
+   "venue": "Brewer's Kitchen & Taproom",
+   "title": "Rocco Rich Live — Saturday 12/19",
+   "date": "2026-12-19"
+  },
+  {
+   "venue": "Argos Inn",
+   "title": "Vinyl DJ Night with DJ Tuggle & Kamal Naeem",
+   "date": "2026-12-19"
+  },
+  {
+   "venue": "K-HOUSE",
+   "title": "Material Objects / Young Legs / Jennie Lowe",
+   "date": "2026-12-19"
+  },
+  {
+   "venue": "Hangar Theatre",
+   "title": "An Improvised Hallmark Movie Channel Musical",
+   "date": "2026-12-19"
+  },
+  {
+   "venue": "Liquid State Brewing",
+   "title": "Ugly Sweater Karaoke w/ Lil' B",
+   "date": "2026-12-19"
+  },
+  {
+   "venue": "K-HOUSE",
+   "title": "VVIZARD KING × JACUH",
+   "date": "2026-12-19"
   }
  ]
 }
