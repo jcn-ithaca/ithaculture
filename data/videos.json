@@ -1,36 +1,6 @@
 {
- "updated": "2026-12-12T08:42:48Z",
+ "updated": "2026-12-13T08:42:22Z",
  "videos": [
-  {
-   "venue": "Brewer's Kitchen & Taproom",
-   "title": "Rachel Beverly Live — Saturday 12/12",
-   "date": "2026-12-12",
-   "performer": "Rachel Beverly",
-   "youtube_id": "M_qWAQ_gL4Q",
-   "channel": "Rachel Beverly",
-   "channel_url": "https://www.youtube.com/@RachelBeverly",
-   "note": "\"Treacherous - Rachel Beverly (Official Video)\". Channel name is exactly hers and its About says she's an Ithaca, NY singer-songwriter (links rachelbeverlymusic.com), matching her Bandsintown bio (Cortland-bred, Ithaca-based); oEmbed 200."
-  },
-  {
-   "venue": "Liquid State Brewing",
-   "title": "Mosaic Foundation w/ DJ Ziggy",
-   "date": "2026-12-12",
-   "performer": "Mosaic Foundation",
-   "youtube_id": "wDH1v7lH31w",
-   "channel": "Mosaic Foundation",
-   "channel_url": "https://www.youtube.com/@mosaicfoundation2",
-   "note": "\"Mosaic Foundation - Promo Video\". Channel name is exactly the band's and its keywords (reggae, dub, Rochester, Ithaca, Yao Foli/Chacha) match the Rochester NY nine-piece roots reggae band (Sonicbids) that regularly plays Ithaca; oEmbed 200."
-  },
-  {
-   "venue": "Misc",
-   "title": "Burns and Kristy Band Holiday Concert",
-   "date": "2026-12-12",
-   "performer": "Burns and Kristy Band",
-   "youtube_id": "ARrEtJsx-2s",
-   "channel": "burnsandkristy",
-   "channel_url": "https://www.youtube.com/@burnsandkristy",
-   "note": "\"The Burns and Kristy Band '12 Days of Ithaca Christmas' Live\". Channel name is exactly the act's, and it also uploaded their official music video \"All My Tears\". Ithaca holiday song fits this Ithaca folk band (Porchfest, GrassRoots); oEmbed 200."
-  },
   {
    "venue": "Misc",
    "title": "Rose & The Bros Holiday Dance Party",
@@ -54,31 +24,6 @@
  ],
  "checked": [
   {
-   "venue": "Hands Four Dancers",
-   "title": "Afternoon of Contras Membership Appreciation Dance",
-   "date": "2026-12-12"
-  },
-  {
-   "venue": "State Theatre",
-   "title": "Ithaca Ballet Presents: The Nutcracker (Saturday 3:00)",
-   "date": "2026-12-12"
-  },
-  {
-   "venue": "K-HOUSE",
-   "title": "Asphodel",
-   "date": "2026-12-12"
-  },
-  {
-   "venue": "K-HOUSE",
-   "title": "DJ Jona",
-   "date": "2026-12-12"
-  },
-  {
-   "venue": "K-HOUSE",
-   "title": "K-HOUSE Holidays",
-   "date": "2026-12-12"
-  },
-  {
    "venue": "State Theatre",
    "title": "Ithaca Ballet Presents: The Nutcracker (Sunday 3:00)",
    "date": "2026-12-13"
@@ -94,64 +39,9 @@
    "date": "2026-12-13"
   },
   {
-   "venue": "K-HOUSE",
-   "title": "No Plans This Wknd with DJ Jona",
-   "date": "2026-12-12"
-  },
-  {
    "venue": "Liquid State Brewing",
    "title": "Comedy Open Mic!",
    "date": "2026-12-14"
-  },
-  {
-   "venue": "Misc",
-   "title": "Contra Dance",
-   "date": "2026-12-12"
-  },
-  {
-   "venue": "Misc",
-   "title": "VOICES Multicultural Chorus",
-   "date": "2026-12-12"
-  },
-  {
-   "venue": "Misc",
-   "title": "A Christmas Cocktail Carol",
-   "date": "2026-12-12"
-  },
-  {
-   "venue": "Misc",
-   "title": "Saltonstall Exhibition Closing Reception",
-   "date": "2026-12-12"
-  },
-  {
-   "venue": "Misc",
-   "title": "Glee Bingo Night",
-   "date": "2026-12-12"
-  },
-  {
-   "venue": "Misc",
-   "title": "Guapea Nights Latin Dance Social with DJ DUDO",
-   "date": "2026-12-12"
-  },
-  {
-   "venue": "Misc",
-   "title": "Maytag Virgin (play)",
-   "date": "2026-12-12"
-  },
-  {
-   "venue": "Misc",
-   "title": "LCA Holiday Fiesta",
-   "date": "2026-12-12"
-  },
-  {
-   "venue": "Misc",
-   "title": "A Christmas Cocktail Carol (8pm)",
-   "date": "2026-12-12"
-  },
-  {
-   "venue": "Misc",
-   "title": "Goth Night with DJ Law & DJ Rob Haze",
-   "date": "2026-12-12"
   },
   {
    "venue": "Misc",
@@ -219,16 +109,6 @@
    "date": "2026-12-16"
   },
   {
-   "venue": "Misc",
-   "title": "Pipe Dream / Asphodel / Wise Bones",
-   "date": "2026-12-12"
-  },
-  {
-   "venue": "Misc",
-   "title": "DJs Hot Cole / Deep Sea Siren / Heathen Sinford",
-   "date": "2026-12-12"
-  },
-  {
    "venue": "K-HOUSE",
    "title": "Súper Madame Album Release Party",
    "date": "2026-12-14"
@@ -292,6 +172,16 @@
    "venue": "K-HOUSE",
    "title": "VVIZARD KING × JACUH",
    "date": "2026-12-19"
+  },
+  {
+   "venue": "Liquid State Brewing",
+   "title": "Holiday String Instrument Jam",
+   "date": "2026-12-20"
+  },
+  {
+   "venue": "Cornell Music",
+   "title": "Call for Papers - Music and Style in the Age of AI: A Symposium",
+   "date": "2026-12-20"
   }
  ]
 }
