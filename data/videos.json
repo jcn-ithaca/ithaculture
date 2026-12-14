@@ -1,16 +1,6 @@
 {
- "updated": "2026-12-13T08:42:22Z",
+ "updated": "2026-12-14T08:42:10Z",
  "videos": [
-  {
-   "venue": "Misc",
-   "title": "Rose & The Bros Holiday Dance Party",
-   "date": "2026-12-13",
-   "performer": "Rose & The Bros",
-   "youtube_id": "89wiUyAazvY",
-   "channel": "Rosie Newton",
-   "channel_url": "https://www.youtube.com/@rosieplutonium",
-   "note": "\"Something About The Song, Rose & The Bros\". roseandthebros.com embeds this video and lists the Dec 13 Bike Bar Holiday Dance Party. The channel belongs to bandleader Rosie Newton (Ithaca-area zydeco/Cajun band); oEmbed 200."
-  },
   {
    "venue": "State Theatre",
    "title": "Gillian Welch & David Rawlings Play Grateful Dead Acoustic Reckoning",
@@ -24,34 +14,9 @@
  ],
  "checked": [
   {
-   "venue": "State Theatre",
-   "title": "Ithaca Ballet Presents: The Nutcracker (Sunday 3:00)",
-   "date": "2026-12-13"
-  },
-  {
-   "venue": "K-HOUSE",
-   "title": "Wise Bones",
-   "date": "2026-12-13"
-  },
-  {
-   "venue": "Liquid State Brewing",
-   "title": "Irish Sessions with Six Mile Craic!",
-   "date": "2026-12-13"
-  },
-  {
    "venue": "Liquid State Brewing",
    "title": "Comedy Open Mic!",
    "date": "2026-12-14"
-  },
-  {
-   "venue": "Misc",
-   "title": "Maytag Virgin (play, matinee)",
-   "date": "2026-12-13"
-  },
-  {
-   "venue": "Misc",
-   "title": "Puppet Plays: miniature theater & live music",
-   "date": "2026-12-13"
   },
   {
    "venue": "K-HOUSE",
@@ -87,11 +52,6 @@
    "venue": "K-HOUSE",
    "title": "Reggae Underground",
    "date": "2026-12-16"
-  },
-  {
-   "venue": "K-HOUSE",
-   "title": "Wise Bones, Bobby Duvet, Andrew Anderson Frankel",
-   "date": "2026-12-13"
   },
   {
    "venue": "Hopshire",
@@ -182,6 +142,16 @@
    "venue": "Cornell Music",
    "title": "Call for Papers - Music and Style in the Age of AI: A Symposium",
    "date": "2026-12-20"
+  },
+  {
+   "venue": "Liquid State Brewing",
+   "title": "Bluegrass Night!",
+   "date": "2026-12-21"
+  },
+  {
+   "venue": "K-HOUSE",
+   "title": "Q Standup Open Mic",
+   "date": "2026-12-21"
   }
  ]
 }
