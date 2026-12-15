@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T08:42:10Z",
+ "updated": "2026-12-15T08:43:20Z",
  "videos": [
   {
    "venue": "State Theatre",
@@ -10,14 +10,29 @@
    "channel": "Acony Records",
    "channel_url": "https://www.youtube.com/@aconyrecords",
    "note": "\"Gillian Welch & David Rawlings - Empty Trainload Of Sky\"; uploaded by Acony Records, the label Welch and Rawlings founded in 2001 (per aconyrecords.com about page)."
+  },
+  {
+   "venue": "Misc",
+   "title": "EYEHATEGOD / Quantifier / Fed Ash / Joyous Shrub",
+   "date": "2026-12-15",
+   "performer": "EYEHATEGOD",
+   "youtube_id": "VepTkVmh-WA",
+   "channel": "Century Media Records",
+   "channel_url": "https://www.youtube.com/@centurymedia",
+   "note": "\"EYEHATEGOD - Medicine Noose (OFFICIAL VIDEO)\"; uploaded by Century Media Records, the New Orleans sludge band's label (re-signed 2020 for A History of Nomadic Behavior); unique name, touring act."
+  },
+  {
+   "venue": "Misc",
+   "title": "Motherwort vs Secret Service Men, with Amber Martin",
+   "date": "2026-12-19",
+   "performer": "Motherwort",
+   "youtube_id": "kD9x8miRGy8",
+   "channel": "Motherwort",
+   "channel_url": "https://www.youtube.com/@motherwortband",
+   "note": "\"Farm Grrrl Folk Punk - Motherwort Short Documentary\"; Ithaca folk-punk band's own channel, linked (with this video) from motherwortband.com."
   }
  ],
  "checked": [
-  {
-   "venue": "Liquid State Brewing",
-   "title": "Comedy Open Mic!",
-   "date": "2026-12-14"
-  },
   {
    "venue": "K-HOUSE",
    "title": "Moment of Truth Monthly Open Mic",
@@ -67,11 +82,6 @@
    "venue": "Liquid State Brewing",
    "title": "Trivia Night w/ Bob Proehl!",
    "date": "2026-12-16"
-  },
-  {
-   "venue": "K-HOUSE",
-   "title": "Súper Madame Album Release Party",
-   "date": "2026-12-14"
   },
   {
    "venue": "Liquid State Brewing",
@@ -167,6 +177,186 @@
    "venue": "Visit Ithaca",
    "title": "Cheers Queers at The Rhine House",
    "date": "2026-12-18"
+  },
+  {
+   "venue": "Misc",
+   "title": "Table for One Trivia",
+   "date": "2026-12-15"
+  },
+  {
+   "venue": "Table for One Trivia",
+   "title": "Trivia: Cellular/PICTURE THIS/Holidaze",
+   "date": "2026-12-15"
+  },
+  {
+   "venue": "Misc",
+   "title": "Salsa Casino class (Level 3)",
+   "date": "2026-12-15"
+  },
+  {
+   "venue": "Misc",
+   "title": "Trivia",
+   "date": "2026-12-15"
+  },
+  {
+   "venue": "Misc",
+   "title": "Presentation Night (short talks + beer)",
+   "date": "2026-12-15"
+  },
+  {
+   "venue": "Misc",
+   "title": "Afro-Cuban Dance Class with live drumming",
+   "date": "2026-12-15"
+  },
+  {
+   "venue": "Misc",
+   "title": "Tuesday Trivia",
+   "date": "2026-12-15"
+  },
+  {
+   "venue": "Misc",
+   "title": "Salsa Casino classes",
+   "date": "2026-12-16"
+  },
+  {
+   "venue": "Misc",
+   "title": "Maytag Virgin (play)",
+   "date": "2026-12-16"
+  },
+  {
+   "venue": "Misc",
+   "title": "Wednesday Open Mic",
+   "date": "2026-12-16"
+  },
+  {
+   "venue": "Misc",
+   "title": "Lifelong Play It Again Theatre + Holiday Open House",
+   "date": "2026-12-17"
+  },
+  {
+   "venue": "Misc",
+   "title": "Holiday Happy Hour",
+   "date": "2026-12-17"
+  },
+  {
+   "venue": "Misc",
+   "title": "Kigurumi and Cocoa Anime Pajama Party",
+   "date": "2026-12-17"
+  },
+  {
+   "venue": "Misc",
+   "title": "Table for One Trivia",
+   "date": "2026-12-17"
+  },
+  {
+   "venue": "Table for One Trivia",
+   "title": "Trivia: Cellular/PICTURE THIS/Holidaze",
+   "date": "2026-12-17"
+  },
+  {
+   "venue": "Misc",
+   "title": "Salsa Casino class (Level 4)",
+   "date": "2026-12-17"
+  },
+  {
+   "venue": "Misc",
+   "title": "London McDaniel & Lava, Jazz & Blues Night",
+   "date": "2026-12-17"
+  },
+  {
+   "venue": "Misc",
+   "title": "Maytag Virgin (play)",
+   "date": "2026-12-17"
+  },
+  {
+   "venue": "Misc",
+   "title": "The Holiday Special: Necrotize / Triple Think / Spoff The Space Man / Jimmy Jordan / Aspen Oullet / Merrow",
+   "date": "2026-12-17"
+  },
+  {
+   "venue": "Misc",
+   "title": "Trampoline: The Big Showdown storytelling final",
+   "date": "2026-12-17"
+  },
+  {
+   "venue": "Misc",
+   "title": "Cheers Queers with Spirit Posse DJs",
+   "date": "2026-12-18"
+  },
+  {
+   "venue": "Misc",
+   "title": "Christmas Caroling",
+   "date": "2026-12-18"
+  },
+  {
+   "venue": "Misc",
+   "title": "Maytag Virgin (play)",
+   "date": "2026-12-18"
+  },
+  {
+   "venue": "Misc",
+   "title": "International Rutabaga Curl",
+   "date": "2026-12-19"
+  },
+  {
+   "venue": "Misc",
+   "title": "Caroling on The Commons",
+   "date": "2026-12-19"
+  },
+  {
+   "venue": "Misc",
+   "title": "Maytag Virgin (play)",
+   "date": "2026-12-19"
+  },
+  {
+   "venue": "Misc",
+   "title": "Diana Leigh's Holiday Spectacular",
+   "date": "2026-12-20"
+  },
+  {
+   "venue": "Misc",
+   "title": "Sunday Game Day",
+   "date": "2026-12-20"
+  },
+  {
+   "venue": "Misc",
+   "title": "Maytag Virgin (play, matinee, closing)",
+   "date": "2026-12-20"
+  },
+  {
+   "venue": "Misc",
+   "title": "Milonga de la Quebrada tango with DJ Steven Thull",
+   "date": "2026-12-20"
+  },
+  {
+   "venue": "Brewer's Kitchen & Taproom",
+   "title": "DJ Bingo-Every Tuesday",
+   "date": "2026-12-22"
+  },
+  {
+   "venue": "K-HOUSE",
+   "title": "SingTrece's Anything Goes Open Mic",
+   "date": "2026-12-22"
+  },
+  {
+   "venue": "Liquid State Brewing",
+   "title": "Comedy Flops: Liquid Laughs",
+   "date": "2026-12-22"
+  },
+  {
+   "venue": "Argos Inn",
+   "title": "Argos Grove: Jazz Trio Performance",
+   "date": "2026-12-23"
+  },
+  {
+   "venue": "Hopshire",
+   "title": "Trivia Night!",
+   "date": "2026-12-23"
+  },
+  {
+   "venue": "K-HOUSE",
+   "title": "Reggae Underground",
+   "date": "2026-12-23"
   }
  ]
 }
