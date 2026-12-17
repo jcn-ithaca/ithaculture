@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T08:42:14Z",
+ "updated": "2026-12-17T08:46:59Z",
  "videos": [
   {
    "venue": "State Theatre",
@@ -267,6 +267,16 @@
    "venue": "Hopshire",
    "title": "Closed",
    "date": "2026-12-24"
+  },
+  {
+   "venue": "Visit Ithaca",
+   "title": "Holiday Side-by-Side with CCOYO and IHS Chorale",
+   "date": "2026-12-19"
+  },
+  {
+   "venue": "Liquid State Brewing",
+   "title": "Trivia Night w/ Bob Proehl!",
+   "date": "2026-12-23"
   }
  ]
 }
