@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T08:43:07Z",
+ "updated": "2026-12-17T08:42:14Z",
  "videos": [
   {
    "venue": "State Theatre",
@@ -24,26 +24,6 @@
  ],
  "checked": [
   {
-   "venue": "Brewer's Kitchen & Taproom",
-   "title": "MYSTERY FLIGHT NIGHT",
-   "date": "2026-12-16"
-  },
-  {
-   "venue": "Argos Inn",
-   "title": "Argos Grove: Jazz Trio Performance",
-   "date": "2026-12-16"
-  },
-  {
-   "venue": "Hopshire",
-   "title": "Trivia Night!",
-   "date": "2026-12-16"
-  },
-  {
-   "venue": "K-HOUSE",
-   "title": "Reggae Underground",
-   "date": "2026-12-16"
-  },
-  {
    "venue": "Hopshire",
    "title": "Science & Suds",
    "date": "2026-12-17"
@@ -52,11 +32,6 @@
    "venue": "Argos Inn",
    "title": "Whistlin' Dyl: & Spice Rack",
    "date": "2026-12-17"
-  },
-  {
-   "venue": "Liquid State Brewing",
-   "title": "Trivia Night w/ Bob Proehl!",
-   "date": "2026-12-16"
   },
   {
    "venue": "Liquid State Brewing",
@@ -152,21 +127,6 @@
    "venue": "Visit Ithaca",
    "title": "Cheers Queers at The Rhine House",
    "date": "2026-12-18"
-  },
-  {
-   "venue": "Misc",
-   "title": "Salsa Casino classes",
-   "date": "2026-12-16"
-  },
-  {
-   "venue": "Misc",
-   "title": "Maytag Virgin (play)",
-   "date": "2026-12-16"
-  },
-  {
-   "venue": "Misc",
-   "title": "Wednesday Open Mic",
-   "date": "2026-12-16"
   },
   {
    "venue": "Misc",
@@ -297,6 +257,16 @@
    "venue": "K-HOUSE",
    "title": "Reggae Underground",
    "date": "2026-12-23"
+  },
+  {
+   "venue": "Visit Ithaca",
+   "title": "Winter Music Series",
+   "date": "2026-12-18"
+  },
+  {
+   "venue": "Hopshire",
+   "title": "Closed",
+   "date": "2026-12-24"
   }
  ]
 }
