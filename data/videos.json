@@ -1,16 +1,6 @@
 {
- "updated": "2026-12-17T08:46:59Z",
+ "updated": "2026-12-18T08:42:29Z",
  "videos": [
-  {
-   "venue": "State Theatre",
-   "title": "Gillian Welch & David Rawlings Play Grateful Dead Acoustic Reckoning",
-   "date": "2026-12-17",
-   "performer": "Gillian Welch & David Rawlings",
-   "youtube_id": "r7LPhf0zk-o",
-   "channel": "Acony Records",
-   "channel_url": "https://www.youtube.com/@aconyrecords",
-   "note": "\"Gillian Welch & David Rawlings - Empty Trainload Of Sky\"; uploaded by Acony Records, the label Welch and Rawlings founded in 2001 (per aconyrecords.com about page)."
-  },
   {
    "venue": "Misc",
    "title": "Motherwort vs Secret Service Men, with Amber Martin",
@@ -23,21 +13,6 @@
   }
  ],
  "checked": [
-  {
-   "venue": "Hopshire",
-   "title": "Science & Suds",
-   "date": "2026-12-17"
-  },
-  {
-   "venue": "Argos Inn",
-   "title": "Whistlin' Dyl: & Spice Rack",
-   "date": "2026-12-17"
-  },
-  {
-   "venue": "Liquid State Brewing",
-   "title": "TRAMPOLINE: What The F*@# Just Happened?",
-   "date": "2026-12-17"
-  },
   {
    "venue": "Brewer's Kitchen & Taproom",
    "title": "HOLIDAY BEER TAP TAKEOVER- 12/18 & 12/19",
@@ -115,68 +90,8 @@
   },
   {
    "venue": "Visit Ithaca",
-   "title": "Marina, Myles, & Claire of Old Time Music! @ South Hill Cider",
-   "date": "2026-12-17"
-  },
-  {
-   "venue": "Visit Ithaca",
-   "title": "Vinyl Showcase",
-   "date": "2026-12-17"
-  },
-  {
-   "venue": "Visit Ithaca",
    "title": "Cheers Queers at The Rhine House",
    "date": "2026-12-18"
-  },
-  {
-   "venue": "Misc",
-   "title": "Lifelong Play It Again Theatre + Holiday Open House",
-   "date": "2026-12-17"
-  },
-  {
-   "venue": "Misc",
-   "title": "Holiday Happy Hour",
-   "date": "2026-12-17"
-  },
-  {
-   "venue": "Misc",
-   "title": "Kigurumi and Cocoa Anime Pajama Party",
-   "date": "2026-12-17"
-  },
-  {
-   "venue": "Misc",
-   "title": "Table for One Trivia",
-   "date": "2026-12-17"
-  },
-  {
-   "venue": "Table for One Trivia",
-   "title": "Trivia: Cellular/PICTURE THIS/Holidaze",
-   "date": "2026-12-17"
-  },
-  {
-   "venue": "Misc",
-   "title": "Salsa Casino class (Level 4)",
-   "date": "2026-12-17"
-  },
-  {
-   "venue": "Misc",
-   "title": "London McDaniel & Lava, Jazz & Blues Night",
-   "date": "2026-12-17"
-  },
-  {
-   "venue": "Misc",
-   "title": "Maytag Virgin (play)",
-   "date": "2026-12-17"
-  },
-  {
-   "venue": "Misc",
-   "title": "The Holiday Special: Necrotize / Triple Think / Spoff The Space Man / Jimmy Jordan / Aspen Oullet / Merrow",
-   "date": "2026-12-17"
-  },
-  {
-   "venue": "Misc",
-   "title": "Trampoline: The Big Showdown storytelling final",
-   "date": "2026-12-17"
   },
   {
    "venue": "Misc",
@@ -277,6 +192,46 @@
    "venue": "Liquid State Brewing",
    "title": "Trivia Night w/ Bob Proehl!",
    "date": "2026-12-23"
+  },
+  {
+   "venue": "Misc",
+   "title": "Cast Iron Cowboys with Raedwald",
+   "date": "2026-12-18"
+  },
+  {
+   "venue": "Misc",
+   "title": "A Christmas Carol staged reading",
+   "date": "2026-12-18"
+  },
+  {
+   "venue": "Misc",
+   "title": "A Dizzmas Story with Dizzy Descretion",
+   "date": "2026-12-18"
+  },
+  {
+   "venue": "Misc",
+   "title": "Noche Cubana lesson & party with Adolfo Castillo",
+   "date": "2026-12-18"
+  },
+  {
+   "venue": "Misc",
+   "title": "Cheers Queers Holiday Edition with Spirit Posse DJs",
+   "date": "2026-12-18"
+  },
+  {
+   "venue": "Misc",
+   "title": "Kids Trivia",
+   "date": "2026-12-19"
+  },
+  {
+   "venue": "Misc",
+   "title": "Wingnut",
+   "date": "2026-12-19"
+  },
+  {
+   "venue": "Hopshire",
+   "title": "Closed",
+   "date": "2026-12-25"
   }
  ]
 }
