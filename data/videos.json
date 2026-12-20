@@ -1,53 +1,18 @@
 {
- "updated": "2026-12-19T08:42:25Z",
+ "updated": "2026-12-20T08:42:26Z",
  "videos": [
   {
-   "venue": "Misc",
-   "title": "Motherwort vs Secret Service Men, with Amber Martin",
-   "date": "2026-12-19",
-   "performer": "Motherwort",
-   "youtube_id": "kD9x8miRGy8",
-   "channel": "Motherwort",
-   "channel_url": "https://www.youtube.com/@motherwortband",
-   "note": "\"Farm Grrrl Folk Punk - Motherwort Short Documentary\"; Ithaca folk-punk band's own channel, linked (with this video) from motherwortband.com."
+   "venue": "Liquid State Brewing",
+   "title": "Johnny Dowd Band w/Model Bottle Camino!",
+   "date": "2026-12-27",
+   "performer": "Johnny Dowd",
+   "youtube_id": "iP2Mxz5pjNs",
+   "channel": "Johnny Dowd",
+   "channel_url": "https://www.youtube.com/@johnnydowdofficial",
+   "note": "\"Johnny Dowd - Honky Tonk\"; Ithaca alt-country singer's own channel (UCvuSVoHU8p3v96in5CYFY3A, 'official YouTube channel for current Johnny Dowd music'), linked from johnnydowd.com, which also lists this Dec 27 Liquid State show."
   }
  ],
  "checked": [
-  {
-   "venue": "Argos Inn",
-   "title": "Cast Iron Cowboys",
-   "date": "2026-12-19"
-  },
-  {
-   "venue": "Brewer's Kitchen & Taproom",
-   "title": "Rocco Rich Live — Saturday 12/19",
-   "date": "2026-12-19"
-  },
-  {
-   "venue": "Argos Inn",
-   "title": "Vinyl DJ Night with DJ Tuggle & Kamal Naeem",
-   "date": "2026-12-19"
-  },
-  {
-   "venue": "K-HOUSE",
-   "title": "Material Objects / Young Legs / Jennie Lowe",
-   "date": "2026-12-19"
-  },
-  {
-   "venue": "Hangar Theatre",
-   "title": "An Improvised Hallmark Movie Channel Musical",
-   "date": "2026-12-19"
-  },
-  {
-   "venue": "Liquid State Brewing",
-   "title": "Ugly Sweater Karaoke w/ Lil' B",
-   "date": "2026-12-19"
-  },
-  {
-   "venue": "K-HOUSE",
-   "title": "VVIZARD KING × JACUH",
-   "date": "2026-12-19"
-  },
   {
    "venue": "Liquid State Brewing",
    "title": "Holiday String Instrument Jam",
@@ -67,21 +32,6 @@
    "venue": "K-HOUSE",
    "title": "Q Standup Open Mic",
    "date": "2026-12-21"
-  },
-  {
-   "venue": "Misc",
-   "title": "International Rutabaga Curl",
-   "date": "2026-12-19"
-  },
-  {
-   "venue": "Misc",
-   "title": "Caroling on The Commons",
-   "date": "2026-12-19"
-  },
-  {
-   "venue": "Misc",
-   "title": "Maytag Virgin (play)",
-   "date": "2026-12-19"
   },
   {
    "venue": "Misc",
@@ -139,29 +89,19 @@
    "date": "2026-12-24"
   },
   {
-   "venue": "Visit Ithaca",
-   "title": "Holiday Side-by-Side with CCOYO and IHS Chorale",
-   "date": "2026-12-19"
-  },
-  {
    "venue": "Liquid State Brewing",
    "title": "Trivia Night w/ Bob Proehl!",
    "date": "2026-12-23"
   },
   {
-   "venue": "Misc",
-   "title": "Kids Trivia",
-   "date": "2026-12-19"
-  },
-  {
-   "venue": "Misc",
-   "title": "Wingnut",
-   "date": "2026-12-19"
-  },
-  {
    "venue": "Hopshire",
    "title": "Closed",
    "date": "2026-12-25"
+  },
+  {
+   "venue": "Visit Ithaca",
+   "title": "Ithaca Sunday Squares",
+   "date": "2026-12-20"
   }
  ]
 }
