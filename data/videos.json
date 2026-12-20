@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T08:42:26Z",
+ "updated": "2026-12-20T08:45:56Z",
  "videos": [
   {
    "venue": "Liquid State Brewing",
@@ -102,6 +102,11 @@
    "venue": "Visit Ithaca",
    "title": "Ithaca Sunday Squares",
    "date": "2026-12-20"
+  },
+  {
+   "venue": "Visit Ithaca",
+   "title": "Vinyl Showcase",
+   "date": "2026-12-24"
   }
  ]
 }
