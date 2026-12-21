@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T15:14:08Z",
+  "updated": "2026-12-21T15:14:18Z",
   "emails": [
     {
       "id": "1a175b8c05a34490",
@@ -80,304 +80,133 @@
       "id": "1a2845a06ab94e14",
       "subject": "Muse: Ithaca nightlife this weekend (Dec 17-20)",
       "date": "2026-12-17T14:13:42Z"
+    },
+    {
+      "id": "1a298ea1357a8fbf",
+      "subject": "Muse: Ithaca nightlife this week (Dec 21-27)",
+      "date": "2026-12-21T14:03:26Z"
     }
   ],
   "events": [
     {
-      "title": "Lifelong Play It Again Theatre + Holiday Open House",
-      "where": "Library Place, 105 W Court St",
-      "start": "2026-12-17T15:00",
-      "end": "2026-12-17T16:30",
-      "url": "",
-      "description": "Free; RSVP requested."
-    },
-    {
-      "title": "Kigurumi and Cocoa Anime Pajama Party",
-      "where": "Moon Reader Manga Cafe, 148 E State St",
-      "start": "2026-12-17T17:00",
-      "end": "2026-12-17T20:00",
+      "title": "Bluegrass Night (open bluegrass jam)",
+      "where": "Liquid State, 620 W Green St",
+      "start": "2026-12-21T17:30",
+      "end": "2026-12-21T20:30",
       "url": "",
       "description": "Free."
     },
     {
-      "title": "Holiday Happy Hour",
-      "where": "Bar Argos, 408 E State St",
-      "start": "2026-12-17T17:00",
-      "end": "2026-12-17T19:00",
+      "title": "Winter Solstice and Yule Celebration",
+      "where": "First Unitarian Society Annex, 306 N Aurora St",
+      "start": "2026-12-21T17:30",
+      "end": "",
+      "url": "",
+      "description": "All ages; check venue page for price."
+    },
+    {
+      "title": "AfroCuban Percussion Class with Adolfo Castillo",
+      "where": "TreeHouse Studio, 119 S Cayuga St",
+      "start": "2026-12-21T18:00",
+      "end": "2026-12-21T19:15",
+      "url": "",
+      "description": "$15/class sliding scale, pre-register."
+    },
+    {
+      "title": "3rd Annual Jim Murphy Celtic Solstice Concert / Coat Drive for Loaves & Fishes",
+      "where": "First Unitarian Society, 306 N Aurora St",
+      "start": "2026-12-21T19:00",
+      "end": "2026-12-21T22:00",
+      "url": "",
+      "description": "Doors 6:30pm, concert 7-8:30pm, open Irish session 8:30-10pm; free (donations and coats accepted)."
+    },
+    {
+      "title": "Tuesday Trivia Night",
+      "where": "Collegetown Bagels, 420 College Ave",
+      "start": "2026-12-22T18:00",
+      "end": "2026-12-22T20:00",
       "url": "",
       "description": "Free."
     },
     {
-      "title": "Table for One Trivia",
-      "where": "Ithaca Bakery, 400 N Meadow St",
-      "start": "2026-12-17T18:00",
-      "end": "2026-12-17T20:00",
-      "url": "",
-      "description": "Free; weekly pattern, check venue page to confirm."
-    },
-    {
-      "title": "Salsa Casino / dance and music classes with Adolfo Castillo",
-      "where": "TreeHouse Studio, 119 S Cayuga St",
-      "start": "2026-12-17T18:30",
-      "end": "",
-      "url": "",
-      "description": "$20/class."
-    },
-    {
-      "title": "Whistlin' Dyl",
-      "where": "Argos Warehouse",
-      "start": "2026-12-17T19:00",
-      "end": "",
-      "url": "",
-      "description": "Check venue page for cover."
-    },
-    {
-      "title": "Maytag Virgin (play)",
-      "where": "Kitchen Theatre, 417 W State St",
-      "start": "2026-12-17T19:00",
-      "end": "",
-      "url": "",
-      "description": "Holiday party from 6:30pm; party tickets $65."
-    },
-    {
-      "title": "Trampoline: The Big Showdown storytelling final",
+      "title": "Pub Theology",
       "where": "Liquid State, 620 W Green St",
-      "start": "2026-12-17T19:00",
-      "end": "2026-12-17T21:00",
-      "url": "",
-      "description": "Doors 6:30pm; $5."
-    },
-    {
-      "title": "London McDaniel & Lava, Jazz & Blues Night",
-      "where": "Ithaca 5 & Dime, 619 W State St",
-      "start": "2026-12-17T19:00",
-      "end": "2026-12-17T21:00",
-      "url": "",
-      "description": "Check venue page for cover."
-    },
-    {
-      "title": "Punk & Poetry: The Holiday Special: Necrotize / Triple Think / Spoff The Space Man / Jimmy Jordan / Aspen Oullet / Merrow",
-      "where": "Nocturnal Cafe, 103 S Geneva St",
-      "start": "2026-12-17T19:30",
+      "start": "2026-12-22T18:30",
       "end": "",
       "url": "",
-      "description": "Doors 7pm; $10; all ages."
+      "description": "21+; check venue page for price."
     },
     {
-      "title": "Gillian Welch & David Rawlings Play Grateful Dead Acoustic Reckoning",
-      "where": "State Theatre, 107 W State St",
-      "start": "2026-12-17T19:30",
-      "end": "",
-      "url": "",
-      "description": "Doors 6:30pm; check venue page for price."
-    },
-    {
-      "title": "Thursgays Ithaca Holiday Spectacular with Skarlet Killz & Queen Tessential",
-      "where": "Ithaca 5 & Dime, 619 W State St",
-      "start": "2026-12-17T21:30",
-      "end": "",
-      "url": "",
-      "description": "Doors 9pm; $5; 21+."
-    },
-    {
-      "title": "Cast Iron Cowboys with Raedwald",
-      "where": "Argos Warehouse",
-      "start": "2026-12-18T17:30",
-      "end": "2026-12-18T20:30",
-      "url": "",
-      "description": "Check venue page for cover."
-    },
-    {
-      "title": "Christmas Caroling",
-      "where": "Gimme Coffee, Cayuga St",
-      "start": "2026-12-18T18:00",
-      "end": "2026-12-18T19:30",
-      "url": "",
-      "description": "Meet at Gimme Coffee."
-    },
-    {
-      "title": "A Christmas Carol staged reading",
-      "where": "Buffalo Street Books, 215 N Cayuga St",
-      "start": "2026-12-18T19:00",
-      "end": "2026-12-18T20:00",
-      "url": "",
-      "description": "Check venue page for price."
-    },
-    {
-      "title": "Maytag Virgin (play)",
-      "where": "Kitchen Theatre, 417 W State St",
-      "start": "2026-12-18T19:00",
-      "end": "",
-      "url": "",
-      "description": "Holiday party from 6:30pm; party tickets $65."
-    },
-    {
-      "title": "The Downtown Men (Billy Joel tribute)",
-      "where": "Hangar Theatre, 801 Taughannock Blvd",
-      "start": "2026-12-18T19:30",
-      "end": "",
-      "url": "",
-      "description": "Doors 6:30pm; $30."
-    },
-    {
-      "title": "Max Childs Holiday Special, 80s edition, with DJ Deep Sea Siren",
+      "title": "ComedyFLOPs: Liquid Laughs improv",
       "where": "Liquid State, 620 W Green St",
-      "start": "2026-12-18T20:00",
+      "start": "2026-12-22T19:00",
+      "end": "2026-12-22T20:30",
+      "url": "",
+      "description": "Free."
+    },
+    {
+      "title": "Richie Stearns, Steve Selin & Friends (old-time tunes)",
+      "where": "Bike Bar Ithaca",
+      "start": "2026-12-22T19:00",
       "end": "",
       "url": "",
-      "description": "Doors 7pm; $15 advance / $20 door; 21+."
+      "description": "Check venue page for cover."
     },
     {
-      "title": "A Dizzmas Story with Dizzy Descretion",
-      "where": "Ithaca 5 & Dime, 619 W State St",
-      "start": "2026-12-18T20:00",
-      "end": "2026-12-18T22:00",
-      "url": "",
-      "description": "No cover."
-    },
-    {
-      "title": "Noche Cubana lesson & party with Adolfo Castillo",
-      "where": "TreeHouse Studio, 119 S Cayuga St",
-      "start": "2026-12-18T20:00",
-      "end": "2026-12-19T01:00",
-      "url": "",
-      "description": "Lesson $15 / party $10 / both $20; 18+."
-    },
-    {
-      "title": "Cheers Queers Holiday Edition with Spirit Posse DJs",
-      "where": "The Rhine House, 632 W Seneca St",
-      "start": "2026-12-18T22:00",
-      "end": "2026-12-19T01:00",
-      "url": "",
-      "description": "Free entry; 21+."
-    },
-    {
-      "title": "International Rutabaga Curl",
-      "where": "Ithaca Farmers Market Pavilion, 545 Third St",
-      "start": "2026-12-19T10:00",
-      "end": "2026-12-19T14:00",
-      "url": "",
-      "description": "Free to watch; $5-$10 to compete."
-    },
-    {
-      "title": "Kids Trivia",
-      "where": "Ithaca 5 & Dime, 619 W State St",
-      "start": "2026-12-19T13:00",
-      "end": "2026-12-19T15:00",
-      "url": "",
-      "description": "Ages 4-12; check venue page for price."
-    },
-    {
-      "title": "Caroling on The Commons",
-      "where": "Ithaca Commons",
-      "start": "2026-12-19T15:00",
+      "title": "Community Candlelight Christmas Service with UU Ithaca Christmas Choir",
+      "where": "Sage Chapel, Cornell University",
+      "start": "2026-12-23T17:00",
       "end": "",
       "url": "",
-      "description": ""
+      "description": "5pm service."
     },
     {
-      "title": "Material Objects / Young Legs / Jennie Lowe",
+      "title": "Argos Grove (jazz: Gabe Condon, Nicholas Walker, Andrew Carroll)",
+      "where": "Argos Inn",
+      "start": "2026-12-23T17:30",
+      "end": "2026-12-23T19:30",
+      "url": "",
+      "description": "Check venue page for cover."
+    },
+    {
+      "title": "Trivia Night with Bob Proehl",
+      "where": "Liquid State, 620 W Green St",
+      "start": "2026-12-23T19:00",
+      "end": "2026-12-23T21:00",
+      "url": "",
+      "description": "Free."
+    },
+    {
+      "title": "Community Candlelight Christmas Service with UU Ithaca Christmas Choir",
+      "where": "Sage Chapel, Cornell University",
+      "start": "2026-12-23T19:30",
+      "end": "",
+      "url": "",
+      "description": "7:30pm service."
+    },
+    {
+      "title": "Lexi's Birthday Party with Spirit Posse DJs",
+      "where": "Ithaca 5 & Dime, 619 W State St",
+      "start": "2026-12-23T20:00",
+      "end": "2026-12-23T23:00",
+      "url": "",
+      "description": "Kitchen open until 10pm; check venue page for cover."
+    },
+    {
+      "title": "Reggae Underground with DJs Ziggy and Double A, hosted by Lady Shen",
       "where": "Room K at K-HOUSE, 121 W State St",
-      "start": "2026-12-19T19:00",
-      "end": "2026-12-19T21:00",
-      "url": "",
-      "description": "Check venue page for cover."
-    },
-    {
-      "title": "Maytag Virgin (play)",
-      "where": "Kitchen Theatre, 417 W State St",
-      "start": "2026-12-19T19:00",
-      "end": "",
-      "url": "",
-      "description": "Holiday party from 6:30pm; party tickets $65."
-    },
-    {
-      "title": "Wingnut",
-      "where": "Ithaca 5 & Dime, 619 W State St",
-      "start": "2026-12-19T19:30",
-      "end": "2026-12-19T22:00",
-      "url": "",
-      "description": "Check venue page for cover."
-    },
-    {
-      "title": "An Improvised Hallmark Movie Channel Musical",
-      "where": "Hangar Theatre, 801 Taughannock Blvd",
-      "start": "2026-12-19T19:30",
-      "end": "2026-12-19T21:00",
-      "url": "",
-      "description": "$30 / $15 students."
-    },
-    {
-      "title": "Motherwort vs Secret Service Men, with Amber Martin",
-      "where": "Nocturnal Cafe, 103 S Geneva St",
-      "start": "2026-12-19T20:00",
-      "end": "",
-      "url": "",
-      "description": "Doors 7pm; $5-$10 suggested; all ages."
-    },
-    {
-      "title": "DJs Tuggle and Kamal Naeem (vinyl)",
-      "where": "Argos Warehouse",
-      "start": "2026-12-19T20:00",
+      "start": "2026-12-23T22:00",
       "end": "",
       "url": "",
       "description": "Check venue page for cover."
     },
     {
-      "title": "Ugly Sweater Karaoke",
+      "title": "Johnny Dowd Band with Model Bottle Camino",
       "where": "Liquid State, 620 W Green St",
-      "start": "2026-12-19T20:00",
-      "end": "2026-12-19T23:00",
+      "start": "2026-12-27T17:00",
+      "end": "2026-12-27T20:00",
       "url": "",
-      "description": "Free."
-    },
-    {
-      "title": "VVIZARD KING x JACUH",
-      "where": "Room K at K-HOUSE, 121 W State St",
-      "start": "2026-12-19T22:00",
-      "end": "",
-      "url": "",
-      "description": "Check venue page for cover."
-    },
-    {
-      "title": "Sunday Game Day",
-      "where": "Ithaca 5 & Dime, 619 W State St",
-      "start": "2026-12-20T11:00",
-      "end": "2026-12-20T20:00",
-      "url": "",
-      "description": "Weekly; check venue page to confirm."
-    },
-    {
-      "title": "Maytag Virgin (play, matinee, closing)",
-      "where": "Kitchen Theatre, 417 W State St",
-      "start": "2026-12-20T14:00",
-      "end": "",
-      "url": "",
-      "description": "Check venue page for price."
-    },
-    {
-      "title": "Milonga de la Quebrada tango with DJ Steven Thull",
-      "where": "TreeHouse Studio, 119 S Cayuga St",
-      "start": "2026-12-20T14:00",
-      "end": "2026-12-20T19:00",
-      "url": "",
-      "description": "Class 2-3pm, dance 3-7pm; check venue page for price."
-    },
-    {
-      "title": "Diana Leigh's Holiday Spectacular",
-      "where": "TreeHouse Studio, 119 S Cayuga St",
-      "start": "2026-12-20T16:00",
-      "end": "2026-12-20T18:30",
-      "url": "",
-      "description": "Check venue page for price."
-    },
-    {
-      "title": "Holiday String Jam",
-      "where": "Liquid State, 620 W Green St",
-      "start": "2026-12-20T17:00",
-      "end": "2026-12-20T19:00",
-      "url": "",
-      "description": "Free."
+      "description": "$10."
     }
   ]
 }
