@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T08:45:05Z",
+ "updated": "2026-12-22T08:42:22Z",
  "videos": [
   {
    "venue": "Liquid State Brewing",
@@ -13,16 +13,6 @@
   }
  ],
  "checked": [
-  {
-   "venue": "Liquid State Brewing",
-   "title": "Bluegrass Night!",
-   "date": "2026-12-21"
-  },
-  {
-   "venue": "K-HOUSE",
-   "title": "Q Standup Open Mic",
-   "date": "2026-12-21"
-  },
   {
    "venue": "Brewer's Kitchen & Taproom",
    "title": "DJ Bingo-Every Tuesday",
@@ -77,6 +67,36 @@
    "venue": "Visit Ithaca",
    "title": "Ithaca Sunday Squares",
    "date": "2026-12-27"
+  },
+  {
+   "venue": "Misc",
+   "title": "Tuesday Trivia Night",
+   "date": "2026-12-22"
+  },
+  {
+   "venue": "Misc",
+   "title": "Pub Theology",
+   "date": "2026-12-22"
+  },
+  {
+   "venue": "Misc",
+   "title": "ComedyFLOPs: Liquid Laughs improv",
+   "date": "2026-12-22"
+  },
+  {
+   "venue": "Misc",
+   "title": "Richie Stearns, Steve Selin & Friends (old-time tunes)",
+   "date": "2026-12-22"
+  },
+  {
+   "venue": "Misc",
+   "title": "Community Candlelight Christmas Service with UU Ithaca Christmas Choir",
+   "date": "2026-12-23"
+  },
+  {
+   "venue": "Misc",
+   "title": "Lexi's Birthday Party with Spirit Posse DJs",
+   "date": "2026-12-23"
   }
  ]
 }
