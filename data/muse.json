@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T15:14:18Z",
+  "updated": "2026-12-24T15:14:10Z",
   "emails": [
     {
       "id": "1a175b8c05a34490",
@@ -85,120 +85,37 @@
       "id": "1a298ea1357a8fbf",
       "subject": "Muse: Ithaca nightlife this week (Dec 21-27)",
       "date": "2026-12-21T14:03:26Z"
+    },
+    {
+      "id": "1a2a859bc47ad11e",
+      "subject": "Muse: Ithaca nightlife this weekend (Dec 24-27)",
+      "date": "2026-12-24T13:59:42Z"
     }
   ],
   "events": [
     {
-      "title": "Bluegrass Night (open bluegrass jam)",
-      "where": "Liquid State, 620 W Green St",
-      "start": "2026-12-21T17:30",
-      "end": "2026-12-21T20:30",
+      "title": "Open Christmas Eve, with a candle and winter spiral",
+      "where": "The Nocturnal Café, 103 S Geneva St",
+      "start": "2026-12-24T16:00",
+      "end": "2026-12-24T20:00",
       "url": "",
-      "description": "Free."
+      "description": "Open Christmas Eve with a candle and winter spiral."
     },
     {
-      "title": "Winter Solstice and Yule Celebration",
-      "where": "First Unitarian Society Annex, 306 N Aurora St",
-      "start": "2026-12-21T17:30",
-      "end": "",
+      "title": "Open Christmas Day, with a candle and winter spiral",
+      "where": "The Nocturnal Café, 103 S Geneva St",
+      "start": "2026-12-25T18:00",
+      "end": "2026-12-25T22:00",
       "url": "",
-      "description": "All ages; check venue page for price."
+      "description": "Open Christmas Day with a candle and winter spiral."
     },
     {
-      "title": "AfroCuban Percussion Class with Adolfo Castillo",
-      "where": "TreeHouse Studio, 119 S Cayuga St",
-      "start": "2026-12-21T18:00",
-      "end": "2026-12-21T19:15",
+      "title": "Noche Latina Posnavideña with Geraldo & Anastasia",
+      "where": "TreeHouse Studio & Lounge, 119 S Cayuga St, 3rd floor",
+      "start": "2026-12-26T19:15",
+      "end": "2026-12-27T01:00",
       "url": "",
-      "description": "$15/class sliding scale, pre-register."
-    },
-    {
-      "title": "3rd Annual Jim Murphy Celtic Solstice Concert / Coat Drive for Loaves & Fishes",
-      "where": "First Unitarian Society, 306 N Aurora St",
-      "start": "2026-12-21T19:00",
-      "end": "2026-12-21T22:00",
-      "url": "",
-      "description": "Doors 6:30pm, concert 7-8:30pm, open Irish session 8:30-10pm; free (donations and coats accepted)."
-    },
-    {
-      "title": "Tuesday Trivia Night",
-      "where": "Collegetown Bagels, 420 College Ave",
-      "start": "2026-12-22T18:00",
-      "end": "2026-12-22T20:00",
-      "url": "",
-      "description": "Free."
-    },
-    {
-      "title": "Pub Theology",
-      "where": "Liquid State, 620 W Green St",
-      "start": "2026-12-22T18:30",
-      "end": "",
-      "url": "",
-      "description": "21+; check venue page for price."
-    },
-    {
-      "title": "ComedyFLOPs: Liquid Laughs improv",
-      "where": "Liquid State, 620 W Green St",
-      "start": "2026-12-22T19:00",
-      "end": "2026-12-22T20:30",
-      "url": "",
-      "description": "Free."
-    },
-    {
-      "title": "Richie Stearns, Steve Selin & Friends (old-time tunes)",
-      "where": "Bike Bar Ithaca",
-      "start": "2026-12-22T19:00",
-      "end": "",
-      "url": "",
-      "description": "Check venue page for cover."
-    },
-    {
-      "title": "Community Candlelight Christmas Service with UU Ithaca Christmas Choir",
-      "where": "Sage Chapel, Cornell University",
-      "start": "2026-12-23T17:00",
-      "end": "",
-      "url": "",
-      "description": "5pm service."
-    },
-    {
-      "title": "Argos Grove (jazz: Gabe Condon, Nicholas Walker, Andrew Carroll)",
-      "where": "Argos Inn",
-      "start": "2026-12-23T17:30",
-      "end": "2026-12-23T19:30",
-      "url": "",
-      "description": "Check venue page for cover."
-    },
-    {
-      "title": "Trivia Night with Bob Proehl",
-      "where": "Liquid State, 620 W Green St",
-      "start": "2026-12-23T19:00",
-      "end": "2026-12-23T21:00",
-      "url": "",
-      "description": "Free."
-    },
-    {
-      "title": "Community Candlelight Christmas Service with UU Ithaca Christmas Choir",
-      "where": "Sage Chapel, Cornell University",
-      "start": "2026-12-23T19:30",
-      "end": "",
-      "url": "",
-      "description": "7:30pm service."
-    },
-    {
-      "title": "Lexi's Birthday Party with Spirit Posse DJs",
-      "where": "Ithaca 5 & Dime, 619 W State St",
-      "start": "2026-12-23T20:00",
-      "end": "2026-12-23T23:00",
-      "url": "",
-      "description": "Kitchen open until 10pm; check venue page for cover."
-    },
-    {
-      "title": "Reggae Underground with DJs Ziggy and Double A, hosted by Lady Shen",
-      "where": "Room K at K-HOUSE, 121 W State St",
-      "start": "2026-12-23T22:00",
-      "end": "",
-      "url": "",
-      "description": "Check venue page for cover."
+      "description": "Post-Christmas Latin workshops 7:15-9:30pm, party 9:30pm-1am; 18+, party $10, workshops $15/$25, workshop + party $20/$30."
     },
     {
       "title": "Johnny Dowd Band with Model Bottle Camino",
