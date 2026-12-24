@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T08:42:17Z",
+ "updated": "2026-12-24T08:42:32Z",
  "videos": [
   {
    "venue": "Liquid State Brewing",
@@ -14,29 +14,9 @@
  ],
  "checked": [
   {
-   "venue": "Argos Inn",
-   "title": "Argos Grove: Jazz Trio Performance",
-   "date": "2026-12-23"
-  },
-  {
-   "venue": "Hopshire",
-   "title": "Trivia Night!",
-   "date": "2026-12-23"
-  },
-  {
-   "venue": "K-HOUSE",
-   "title": "Reggae Underground",
-   "date": "2026-12-23"
-  },
-  {
    "venue": "Hopshire",
    "title": "Closed",
    "date": "2026-12-24"
-  },
-  {
-   "venue": "Liquid State Brewing",
-   "title": "Trivia Night w/ Bob Proehl!",
-   "date": "2026-12-23"
   },
   {
    "venue": "Hopshire",
@@ -54,16 +34,6 @@
    "date": "2026-12-27"
   },
   {
-   "venue": "Misc",
-   "title": "Community Candlelight Christmas Service with UU Ithaca Christmas Choir",
-   "date": "2026-12-23"
-  },
-  {
-   "venue": "Misc",
-   "title": "Lexi's Birthday Party with Spirit Posse DJs",
-   "date": "2026-12-23"
-  },
-  {
    "venue": "Argos Inn",
    "title": "Argos Grove: Jazz Trio Performance",
    "date": "2026-12-30"
@@ -72,6 +42,31 @@
    "venue": "Hopshire",
    "title": "Trivia Night!",
    "date": "2026-12-30"
+  },
+  {
+   "venue": "K-HOUSE",
+   "title": "K-HOUSE CLOSED CHRISTMAS DAY",
+   "date": "2026-12-25"
+  },
+  {
+   "venue": "Hopshire",
+   "title": "Closing at 7P",
+   "date": "2026-12-31"
+  },
+  {
+   "venue": "K-HOUSE",
+   "title": "New Year’s Eve Pajama Party at K-HOUSE",
+   "date": "2026-12-31"
+  },
+  {
+   "venue": "Argos Inn",
+   "title": "New Year's Gala 2027",
+   "date": "2026-12-31"
+  },
+  {
+   "venue": "Liquid State Brewing",
+   "title": "Liquid State's NYE Spectacular!!!",
+   "date": "2026-12-31"
   }
  ]
 }
