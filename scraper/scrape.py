@@ -630,6 +630,27 @@ def muse_home(where):
     return next((name for name, keys in MUSE_VENUES.items() if any(k in w for k in keys)), None)
 
 
+# Venues sometimes list a day they're shut, e.g. Hopshire's "Closed" or
+# "K-HOUSE CLOSED CHRISTMAS DAY". These aren't events, so they're skipped,
+# along with "Closing at 7P"-style hours notices. A show's "Closing Night" or a
+# "Closing Reception" is kept.
+CLOSURE_LEAD_RE = re.compile(
+    r"^(?:[\W_]+|we(?:'|\u2019| a)re\s+|(?:the\s+)?(?:venue|bar|brewery|taproom|"
+    r"cinema|theat(?:er|re)|farm|store|shop)\s+|(?:is|are|will\s+be)\s+)+", re.I)
+CLOSURE_RE = re.compile(r"^(?:closed\b(?!\s+(?:doors|set|captions?|captioned|session|caption))"
+                        r"|closing\s+(?:early|at\b|@|\d))", re.I)
+
+
+def is_closure(e):
+    title = e["title"].lower().replace("\u2019", "'")
+    for name in (e["venue"], e["venue"].replace("-", " "), e.get("where", "")):
+        name = name.lower().strip()
+        if name and title.startswith(name):
+            title = title[len(name):]
+            break
+    return bool(CLOSURE_RE.match(CLOSURE_LEAD_RE.sub("", title)))
+
+
 def drop_roundup_duplicates(events, roundups):
     """Drop roundup listings (in order) that a venue scraper, or an earlier
     roundup, already has that day. A roundup listing at a venue we scrape is
@@ -1708,6 +1729,10 @@ def main():
 
     today = now().date()
     events = [e for e in events if dt.datetime.fromisoformat(e["start"]).date() >= today]
+    for e in [e for e in events if is_closure(e)]:
+        print(f"skipped closure notice: {e['venue']}: {e['title']}")
+    # Before the roundup dedupe, so a notice can't knock out a real listing.
+    events = [e for e in events if not is_closure(e)]
     events = drop_roundup_duplicates(events, [MUSE_VENUE, "Visit Ithaca"])
     events.sort(key=lambda e: (e["start"], e["venue"], e["title"]))
     try:
