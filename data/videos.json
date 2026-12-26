@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:42:01Z",
+ "updated": "2026-12-26T08:42:33Z",
  "videos": [
   {
    "venue": "Liquid State Brewing",
@@ -10,14 +10,19 @@
    "channel": "Johnny Dowd",
    "channel_url": "https://www.youtube.com/@johnnydowdofficial",
    "note": "\"Johnny Dowd - Honky Tonk\"; Ithaca alt-country singer's own channel (UCvuSVoHU8p3v96in5CYFY3A, 'official YouTube channel for current Johnny Dowd music'), linked from johnnydowd.com, which also lists this Dec 27 Liquid State show."
+  },
+  {
+   "venue": "Visit Ithaca",
+   "title": "Sarah Noell at South Hill Cider Community Concert Series",
+   "date": "2027-01-02",
+   "performer": "Sarah Noell",
+   "youtube_id": "022D-jpqLDA",
+   "channel": "Sarah Noell - Topic",
+   "channel_url": "https://www.youtube.com/channel/UCFL_lPwXFgSYvJFtngqk-HQ",
+   "note": "\"Love in Amber\" (track 2 of her debut album Good God); YouTube's auto-generated artist channel for Ithaca folk singer-songwriter Sarah Noell, embedded in NYS Music's review of the album; Bandcamp lists the same track list and 'Ithaca, New York'."
   }
  ],
  "checked": [
-  {
-   "venue": "Hopshire",
-   "title": "Closed",
-   "date": "2026-12-25"
-  },
   {
    "venue": "Visit Ithaca",
    "title": "Ithaca Sunday Squares",
@@ -32,11 +37,6 @@
    "venue": "Hopshire",
    "title": "Trivia Night!",
    "date": "2026-12-30"
-  },
-  {
-   "venue": "K-HOUSE",
-   "title": "K-HOUSE CLOSED CHRISTMAS DAY",
-   "date": "2026-12-25"
   },
   {
    "venue": "Hopshire",
@@ -62,11 +62,6 @@
    "venue": "Liquid State Brewing",
    "title": "Trivia Night w/ Bob Proehl!",
    "date": "2026-12-30"
-  },
-  {
-   "venue": "Misc",
-   "title": "Candle and winter spiral at The Nocturnal Café",
-   "date": "2026-12-25"
   },
   {
    "venue": "Misc",
