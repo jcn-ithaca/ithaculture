@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T15:14:10Z",
+  "updated": "2026-12-28T15:14:17Z",
   "emails": [
     {
       "id": "1a175b8c05a34490",
@@ -90,40 +90,181 @@
       "id": "1a2a859bc47ad11e",
       "subject": "Muse: Ithaca nightlife this weekend (Dec 24-27)",
       "date": "2026-12-24T13:59:42Z"
+    },
+    {
+      "id": "1a2bcf5081543ad6",
+      "subject": "Muse: Ithaca nightlife this week (Dec 28-Jan 3)",
+      "date": "2026-12-28T14:01:44Z"
     }
   ],
   "events": [
     {
-      "title": "Candle and winter spiral at The Nocturnal Café",
-      "where": "The Nocturnal Café, 103 S Geneva St",
-      "start": "2026-12-24T16:00",
-      "end": "2026-12-24T20:00",
+      "title": "Tuesday Trivia Night",
+      "where": "Collegetown Bagels, 420 College Ave",
+      "start": "2026-12-29T18:00",
+      "end": "2026-12-29T20:00",
       "url": "",
-      "description": "Open Christmas Eve with a candle and winter spiral."
+      "description": "Free; $40 gift card for the winning team."
     },
     {
-      "title": "Candle and winter spiral at The Nocturnal Café",
-      "where": "The Nocturnal Café, 103 S Geneva St",
-      "start": "2026-12-25T18:00",
-      "end": "2026-12-25T22:00",
+      "title": "Trivia",
+      "where": "Personal Best Brewing, 321 W State St",
+      "start": "2026-12-29T18:30",
+      "end": "",
       "url": "",
-      "description": "Open Christmas Day with a candle and winter spiral."
+      "description": "Check venue page for details."
     },
     {
-      "title": "Noche Latina Posnavideña with Geraldo & Anastasia",
-      "where": "TreeHouse Studio & Lounge, 119 S Cayuga St, 3rd floor",
-      "start": "2026-12-26T19:15",
-      "end": "2026-12-27T01:00",
+      "title": "Suzanne's Irish Session",
+      "where": "First Presbyterian Church, 315 N Cayuga St",
+      "start": "2026-12-29T19:00",
+      "end": "2026-12-29T21:00",
       "url": "",
-      "description": "Post-Christmas Latin workshops 7:15-9:30pm, party 9:30pm-1am; 18+, party $10, workshops $15/$25, workshop + party $20/$30."
+      "description": "Participatory Irish tune session."
     },
     {
-      "title": "Johnny Dowd Band with Model Bottle Camino",
+      "title": "Tuesday Trivia",
+      "where": "Ithaca 5 & Dime, 619 W State St",
+      "start": "2026-12-29T20:30",
+      "end": "",
+      "url": "",
+      "description": "Free weekly trivia; not confirmed for this holiday week, check the venue page."
+    },
+    {
+      "title": "Wednesday jazz trio",
+      "where": "Bar Argos, 408 E State St",
+      "start": "2026-12-30T17:30",
+      "end": "2026-12-30T19:30",
+      "url": "",
+      "description": "Weekly; performer not named, check venue page."
+    },
+    {
+      "title": "Trivia Night",
       "where": "Liquid State, 620 W Green St",
-      "start": "2026-12-27T17:00",
-      "end": "2026-12-27T20:00",
+      "start": "2026-12-30T19:00",
+      "end": "",
       "url": "",
-      "description": "$10."
+      "description": "Weekly; not confirmed for this holiday week, check venue page."
+    },
+    {
+      "title": "Wednesday Open Mic Night",
+      "where": "The Nocturnal Cafe, 103 S Geneva St",
+      "start": "2026-12-30T19:00",
+      "end": "2026-12-30T22:00",
+      "url": "",
+      "description": ""
+    },
+    {
+      "title": "New Year's Eve Party",
+      "where": "Bickering Twins, 114 N Cayuga St",
+      "start": "2026-12-31T11:00",
+      "end": "2026-12-31T21:00",
+      "url": "",
+      "description": "Check venue page for price."
+    },
+    {
+      "title": "New Year, New Wig, New Me",
+      "where": "Bookies Sports Bar & Lounge, 119 E State St",
+      "start": "2026-12-31T18:00",
+      "end": "2027-01-01T00:00",
+      "url": "",
+      "description": "Wig party with music by Jay Meadows and a champagne toast; no cover."
+    },
+    {
+      "title": "Annual New Year's Eve Pajama Party",
+      "where": "K-House / Room K, 121 W Martin Luther King Jr St",
+      "start": "2026-12-31T18:00",
+      "end": "2027-01-01T01:00",
+      "url": "",
+      "description": "Karaoke upstairs (all ages until 9pm, 21+ after), DJ ha-MEEN downstairs from 9pm; free before 9pm, $10 after."
+    },
+    {
+      "title": "Midnight in Manhattan",
+      "where": "The Hotel Ithaca",
+      "start": "2026-12-31T19:00",
+      "end": "",
+      "url": "",
+      "description": "Dinner, open bar, live DJ and dancing, midnight toast; overnight package available, check venue page for price."
+    },
+    {
+      "title": "Motherwort",
+      "where": "Pete's Cayuga Bar, 116 S Cayuga St",
+      "start": "2026-12-31T20:00",
+      "end": "",
+      "url": "",
+      "description": "Check venue page for cover."
+    },
+    {
+      "title": "Argos New Year's Gala",
+      "where": "Argos Inn / Bar Argos, 408 E State St",
+      "start": "2026-12-31T21:00",
+      "end": "2027-01-01T02:00",
+      "url": "",
+      "description": "Doors 8:30pm; New Planets, DJ Tuggle, Date Night and Zack Knewstub Trio; 21+, $50 advance / $60 day of."
+    },
+    {
+      "title": "Liquid State's NYE Spectacular",
+      "where": "Liquid State, 620 W Green St",
+      "start": "2026-12-31T21:00",
+      "end": "2027-01-01T01:30",
+      "url": "",
+      "description": "Two stages of DJs and performers, Skarlet Killz countdown; doors 8pm, $20 advance / $25 day of."
+    },
+    {
+      "title": "Village at Ithaca New Years Celebration",
+      "where": "Ithaca Downtown Conference Center, 116 E Green St",
+      "start": "2026-12-31T21:00",
+      "end": "2027-01-01T00:00",
+      "url": "",
+      "description": "Live DJ, dancing, food and games; all ages, free."
+    },
+    {
+      "title": "New Year's at Farm to Feast",
+      "where": "Farm to Feast, 112 W Green St",
+      "start": "2026-12-31T21:00",
+      "end": "2027-01-01T01:00",
+      "url": "",
+      "description": "Hosted by Tilia Cordata with DJ JustAlex.Drag; check venue page for price."
+    },
+    {
+      "title": "Showtime The Band",
+      "where": "Ithaca Ale House, 301 E State St",
+      "start": "2026-12-31T21:30",
+      "end": "2027-01-01T00:30",
+      "url": "",
+      "description": "No cover."
+    },
+    {
+      "title": "Heavy Bone",
+      "where": "Ithaca 5 & Dime, 619 W State St",
+      "start": "2026-12-31T23:00",
+      "end": "2027-01-01T01:00",
+      "url": "",
+      "description": "Good-time zydeco; doors 10pm, $10 at the door."
+    },
+    {
+      "title": "Cheers Queers",
+      "where": "The Rhine House, 632 W Seneca St",
+      "start": "2027-01-01",
+      "end": "",
+      "url": "",
+      "description": "Usually every Friday night, but no Jan 1 post was found; check the venue page."
+    },
+    {
+      "title": "Ithaca Gallery Night",
+      "where": "Downtown Ithaca galleries",
+      "start": "2027-01-01T17:00",
+      "end": "2027-01-01T20:00",
+      "url": "",
+      "description": "Listings conflict: some say January Gallery Night is Jan 8, not Jan 1; check before going."
+    },
+    {
+      "title": "The $100 Laugh-Off",
+      "where": "Camilla Shade Studio at The Cherry Arts, 130 Cherry St",
+      "start": "2027-01-02T19:00",
+      "end": "",
+      "url": "",
+      "description": "Stand-up showcase; check venue page for ticket price."
     }
   ]
 }
