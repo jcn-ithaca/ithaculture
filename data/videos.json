@@ -1,16 +1,6 @@
 {
- "updated": "2026-12-27T08:42:31Z",
+ "updated": "2026-12-28T08:42:10Z",
  "videos": [
-  {
-   "venue": "Liquid State Brewing",
-   "title": "Johnny Dowd Band w/Model Bottle Camino!",
-   "date": "2026-12-27",
-   "performer": "Johnny Dowd",
-   "youtube_id": "iP2Mxz5pjNs",
-   "channel": "Johnny Dowd",
-   "channel_url": "https://www.youtube.com/@johnnydowdofficial",
-   "note": "\"Johnny Dowd - Honky Tonk\"; Ithaca alt-country singer's own channel (UCvuSVoHU8p3v96in5CYFY3A, 'official YouTube channel for current Johnny Dowd music'), linked from johnnydowd.com, which also lists this Dec 27 Liquid State show."
-  },
   {
    "venue": "Visit Ithaca",
    "title": "Sarah Noell at South Hill Cider Community Concert Series",
@@ -23,11 +13,6 @@
   }
  ],
  "checked": [
-  {
-   "venue": "Visit Ithaca",
-   "title": "Ithaca Sunday Squares",
-   "date": "2026-12-27"
-  },
   {
    "venue": "Argos Inn",
    "title": "Argos Grove: Jazz Trio Performance",
@@ -67,6 +52,11 @@
    "venue": "Visit Ithaca",
    "title": "Vinyl Showcase",
    "date": "2026-12-31"
+  },
+  {
+   "venue": "Liquid State Brewing",
+   "title": "Old Time Jam",
+   "date": "2027-01-04"
   }
  ]
 }
