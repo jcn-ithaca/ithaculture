@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:43:06Z",
+ "updated": "2026-12-30T08:42:04Z",
  "videos": [
   {
    "venue": "Visit Ithaca",
@@ -70,26 +70,6 @@
   },
   {
    "venue": "Misc",
-   "title": "Tuesday Trivia Night",
-   "date": "2026-12-29"
-  },
-  {
-   "venue": "Misc",
-   "title": "Trivia",
-   "date": "2026-12-29"
-  },
-  {
-   "venue": "Misc",
-   "title": "Suzanne's Irish Session",
-   "date": "2026-12-29"
-  },
-  {
-   "venue": "Misc",
-   "title": "Tuesday Trivia",
-   "date": "2026-12-29"
-  },
-  {
-   "venue": "Misc",
    "title": "Wednesday Open Mic Night",
    "date": "2026-12-30"
   },
@@ -152,6 +132,21 @@
    "venue": "Visit Ithaca",
    "title": "Ithaca Sunday Squares",
    "date": "2027-01-03"
+  },
+  {
+   "venue": "Argos Inn",
+   "title": "Argos Grove: Jazz Trio Performance",
+   "date": "2027-01-06"
+  },
+  {
+   "venue": "Hopshire",
+   "title": "Trivia Night!",
+   "date": "2027-01-06"
+  },
+  {
+   "venue": "K-HOUSE",
+   "title": "Reggae Underground",
+   "date": "2027-01-06"
   }
  ]
 }
