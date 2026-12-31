@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T15:14:17Z",
+  "updated": "2026-12-31T15:14:21Z",
   "emails": [
     {
       "id": "1a175b8c05a34490",
@@ -95,65 +95,14 @@
       "id": "1a2bcf5081543ad6",
       "subject": "Muse: Ithaca nightlife this week (Dec 28-Jan 3)",
       "date": "2026-12-28T14:01:44Z"
+    },
+    {
+      "id": "1a2cc66fb5b8b24a",
+      "subject": "Muse: Ithaca nightlife this weekend (Dec 31-Jan 3)",
+      "date": "2026-12-31T14:00:30Z"
     }
   ],
   "events": [
-    {
-      "title": "Tuesday Trivia Night",
-      "where": "Collegetown Bagels, 420 College Ave",
-      "start": "2026-12-29T18:00",
-      "end": "2026-12-29T20:00",
-      "url": "",
-      "description": "Free; $40 gift card for the winning team."
-    },
-    {
-      "title": "Trivia",
-      "where": "Personal Best Brewing, 321 W State St",
-      "start": "2026-12-29T18:30",
-      "end": "",
-      "url": "",
-      "description": "Check venue page for details."
-    },
-    {
-      "title": "Suzanne's Irish Session",
-      "where": "First Presbyterian Church, 315 N Cayuga St",
-      "start": "2026-12-29T19:00",
-      "end": "2026-12-29T21:00",
-      "url": "",
-      "description": "Participatory Irish tune session."
-    },
-    {
-      "title": "Tuesday Trivia",
-      "where": "Ithaca 5 & Dime, 619 W State St",
-      "start": "2026-12-29T20:30",
-      "end": "",
-      "url": "",
-      "description": "Free weekly trivia; not confirmed for this holiday week, check the venue page."
-    },
-    {
-      "title": "Wednesday jazz trio",
-      "where": "Bar Argos, 408 E State St",
-      "start": "2026-12-30T17:30",
-      "end": "2026-12-30T19:30",
-      "url": "",
-      "description": "Weekly; performer not named, check venue page."
-    },
-    {
-      "title": "Trivia Night",
-      "where": "Liquid State, 620 W Green St",
-      "start": "2026-12-30T19:00",
-      "end": "",
-      "url": "",
-      "description": "Weekly; not confirmed for this holiday week, check venue page."
-    },
-    {
-      "title": "Wednesday Open Mic Night",
-      "where": "The Nocturnal Cafe, 103 S Geneva St",
-      "start": "2026-12-30T19:00",
-      "end": "2026-12-30T22:00",
-      "url": "",
-      "description": ""
-    },
     {
       "title": "NYE Day Party",
       "where": "Bickering Twins, 114 N Cayuga St",
@@ -161,6 +110,14 @@
       "end": "2026-12-31T21:00",
       "url": "",
       "description": "New Year's Eve party, 11am-9pm; check venue page for price."
+    },
+    {
+      "title": "London McDaniels & Lava jazz",
+      "where": "Ithaca 5 & Dime, 619 W State St",
+      "start": "2026-12-31T18:00",
+      "end": "2026-12-31T20:00",
+      "url": "",
+      "description": "Early jazz set; cover not stated (late show is Heavy Bone)."
     },
     {
       "title": "New Year, New Wig, New Me",
@@ -184,23 +141,15 @@
       "start": "2026-12-31T19:00",
       "end": "",
       "url": "",
-      "description": "Dinner, open bar, live DJ and dancing, midnight toast; overnight package available, check venue page for price."
+      "description": "Dinner, open bar, live DJ (9pm-12:30am) and dancing, midnight toast; overnight package available, check venue page for price."
     },
     {
-      "title": "Motherwort",
+      "title": "Motherwort, Purple Gas Bubble, and Six Pound Test",
       "where": "Pete's Cayuga Bar, 116 S Cayuga St",
       "start": "2026-12-31T20:00",
-      "end": "",
+      "end": "2026-12-31T23:00",
       "url": "",
       "description": "Check venue page for cover."
-    },
-    {
-      "title": "Argos New Year's Gala",
-      "where": "Argos Inn / Bar Argos, 408 E State St",
-      "start": "2026-12-31T21:00",
-      "end": "2027-01-01T02:00",
-      "url": "",
-      "description": "Doors 8:30pm; New Planets, DJ Tuggle, Date Night and Zack Knewstub Trio; 21+, $50 advance / $60 day of."
     },
     {
       "title": "Liquid State's NYE Spectacular",
@@ -208,7 +157,31 @@
       "start": "2026-12-31T21:00",
       "end": "2027-01-01T01:30",
       "url": "",
-      "description": "Two stages of DJs and performers, Skarlet Killz countdown; doors 8pm, $20 advance / $25 day of."
+      "description": "Three stages of DJs and performers, Skarlet Killz countdown; doors 8pm; advance pricing ended, check venue page for price."
+    },
+    {
+      "title": "Argos New Year's Gala",
+      "where": "Argos Inn / Bar Argos, 408 E State St",
+      "start": "2026-12-31T21:00",
+      "end": "2027-01-01T02:00",
+      "url": "",
+      "description": "New Planets, DJ Tuggle, Date Night and Zack Knewstub Trio; 21+; advance sold out, limited door tickets $60, arrive at the 8pm start."
+    },
+    {
+      "title": "Spirit Posse DJs",
+      "where": "The Rhine House, 632 W Seneca St",
+      "start": "2026-12-31T21:00",
+      "end": "2027-01-01T01:00",
+      "url": "",
+      "description": "Free New Year's Eve dance party with champagne toast."
+    },
+    {
+      "title": "Spoff the Spaceman + Kinky Pinkies",
+      "where": "The Nocturnal Cafe, 103 S Geneva St",
+      "start": "2026-12-31T21:00",
+      "end": "",
+      "url": "",
+      "description": "Check venue page for cover."
     },
     {
       "title": "Village at Ithaca New Years Celebration",
@@ -224,7 +197,7 @@
       "start": "2026-12-31T21:00",
       "end": "2027-01-01T01:00",
       "url": "",
-      "description": "New Year's at Farm to Feast, hosted by Tilia Cordata with DJ JustAlex.Drag; check venue page for price."
+      "description": "New Year's at Farm to Feast, hosted by Tilia Cordata with DJ JustAlex.Drag; free party (dinner is separate)."
     },
     {
       "title": "Showtime The Band",
@@ -251,20 +224,12 @@
       "description": "Usually every Friday night, but no Jan 1 post was found; check the venue page."
     },
     {
-      "title": "Ithaca Gallery Night",
-      "where": "Downtown Ithaca galleries",
-      "start": "2027-01-01T17:00",
-      "end": "2027-01-01T20:00",
-      "url": "",
-      "description": "Listings conflict: some say January Gallery Night is Jan 8, not Jan 1; check before going."
-    },
-    {
       "title": "The $100 Laugh-Off",
       "where": "Camilla Shade Studio at The Cherry Arts, 130 Cherry St",
       "start": "2027-01-02T19:00",
       "end": "",
       "url": "",
-      "description": "Stand-up showcase; check venue page for ticket price."
+      "description": "Stand-up showcase, BYOB; check venue page for ticket price."
     }
   ]
 }
