@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T08:42:10Z",
+ "updated": "2026-12-31T08:45:04Z",
  "videos": [
   {
    "venue": "Visit Ithaca",
@@ -127,6 +127,11 @@
    "venue": "Hopshire",
    "title": "Singer/Songwriter Night by Dan Forsyth",
    "date": "2027-01-07"
+  },
+  {
+   "venue": "Liquid State Brewing",
+   "title": "Trivia Night w/ Bob Proehl!",
+   "date": "2027-01-06"
   }
  ]
 }
