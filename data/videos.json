@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T08:42:04Z",
+ "updated": "2026-12-31T08:42:10Z",
  "videos": [
   {
    "venue": "Visit Ithaca",
@@ -24,16 +24,6 @@
  ],
  "checked": [
   {
-   "venue": "Argos Inn",
-   "title": "Argos Grove: Jazz Trio Performance",
-   "date": "2026-12-30"
-  },
-  {
-   "venue": "Hopshire",
-   "title": "Trivia Night!",
-   "date": "2026-12-30"
-  },
-  {
    "venue": "Hopshire",
    "title": "Closing at 7P",
    "date": "2026-12-31"
@@ -54,11 +44,6 @@
    "date": "2026-12-31"
   },
   {
-   "venue": "Liquid State Brewing",
-   "title": "Trivia Night w/ Bob Proehl!",
-   "date": "2026-12-30"
-  },
-  {
    "venue": "Visit Ithaca",
    "title": "Vinyl Showcase",
    "date": "2026-12-31"
@@ -67,16 +52,6 @@
    "venue": "Liquid State Brewing",
    "title": "Old Time Jam",
    "date": "2027-01-04"
-  },
-  {
-   "venue": "Misc",
-   "title": "Wednesday Open Mic Night",
-   "date": "2026-12-30"
-  },
-  {
-   "venue": "K-HOUSE",
-   "title": "Reggae Underground",
-   "date": "2026-12-30"
   },
   {
    "venue": "Misc",
@@ -147,6 +122,11 @@
    "venue": "K-HOUSE",
    "title": "Reggae Underground",
    "date": "2027-01-06"
+  },
+  {
+   "venue": "Hopshire",
+   "title": "Singer/Songwriter Night by Dan Forsyth",
+   "date": "2027-01-07"
   }
  ]
 }
