@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T08:45:04Z",
+ "updated": "2027-01-01T08:42:22Z",
  "videos": [
   {
    "venue": "Visit Ithaca",
@@ -10,83 +10,13 @@
    "channel": "Sarah Noell - Topic",
    "channel_url": "https://www.youtube.com/channel/UCFL_lPwXFgSYvJFtngqk-HQ",
    "note": "\"Love in Amber\" (track 2 of her debut album Good God); YouTube's auto-generated artist channel for Ithaca folk singer-songwriter Sarah Noell, embedded in NYS Music's review of the album; Bandcamp lists the same track list and 'Ithaca, New York'."
-  },
-  {
-   "venue": "Misc",
-   "title": "Motherwort",
-   "date": "2026-12-31",
-   "performer": "Motherwort",
-   "youtube_id": "xPI_wHs9MhY",
-   "channel": "Motherwort",
-   "channel_url": "https://www.youtube.com/@motherwortband",
-   "note": "\"My Call - Motherwort (Live at CSMA)\"; uploaded by the Ithaca folk-punk band's own channel @motherwortband, which motherwortband.com links to."
   }
  ],
  "checked": [
   {
-   "venue": "Hopshire",
-   "title": "Closing at 7P",
-   "date": "2026-12-31"
-  },
-  {
-   "venue": "K-HOUSE",
-   "title": "New Year’s Eve Pajama Party at K-HOUSE",
-   "date": "2026-12-31"
-  },
-  {
-   "venue": "Argos Inn",
-   "title": "New Year's Gala 2027",
-   "date": "2026-12-31"
-  },
-  {
-   "venue": "Liquid State Brewing",
-   "title": "Liquid State's NYE Spectacular!!!",
-   "date": "2026-12-31"
-  },
-  {
-   "venue": "Visit Ithaca",
-   "title": "Vinyl Showcase",
-   "date": "2026-12-31"
-  },
-  {
    "venue": "Liquid State Brewing",
    "title": "Old Time Jam",
    "date": "2027-01-04"
-  },
-  {
-   "venue": "Misc",
-   "title": "NYE Day Party",
-   "date": "2026-12-31"
-  },
-  {
-   "venue": "Misc",
-   "title": "New Year, New Wig, New Me",
-   "date": "2026-12-31"
-  },
-  {
-   "venue": "Misc",
-   "title": "Midnight in Manhattan",
-   "date": "2026-12-31"
-  },
-  {
-   "venue": "Misc",
-   "title": "Tilia Cordata and DJ JustAlex.Drag",
-   "date": "2026-12-31"
-  },
-  {
-   "venue": "Misc",
-   "title": "Village at Ithaca New Years Celebration",
-   "date": "2026-12-31"
-  },
-  {
-   "venue": "Misc",
-   "title": "Showtime The Band",
-   "date": "2026-12-31"
-  },
-  {
-   "venue": "Misc",
-   "title": "Heavy Bone",
-   "date": "2026-12-31"
   },
   {
    "venue": "Misc",
@@ -132,6 +62,11 @@
    "venue": "Liquid State Brewing",
    "title": "Trivia Night w/ Bob Proehl!",
    "date": "2027-01-06"
+  },
+  {
+   "venue": "Hopshire",
+   "title": "Live Music – Cielle on Solid Ground",
+   "date": "2027-01-08"
   }
  ]
 }
