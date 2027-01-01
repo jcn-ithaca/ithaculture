@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:42:22Z",
+ "updated": "2027-01-01T08:45:53Z",
  "videos": [
   {
    "venue": "Visit Ithaca",
@@ -10,6 +10,16 @@
    "channel": "Sarah Noell - Topic",
    "channel_url": "https://www.youtube.com/channel/UCFL_lPwXFgSYvJFtngqk-HQ",
    "note": "\"Love in Amber\" (track 2 of her debut album Good God); YouTube's auto-generated artist channel for Ithaca folk singer-songwriter Sarah Noell, embedded in NYS Music's review of the album; Bandcamp lists the same track list and 'Ithaca, New York'."
+  },
+  {
+   "venue": "Visit Ithaca",
+   "title": "Travis Knapp: South Hill Cider Community Concert Series",
+   "date": "2027-01-07",
+   "performer": "Travis Knapp",
+   "youtube_id": "6xnweUar0YE",
+   "channel": "Travis Knapp",
+   "channel_url": "https://www.youtube.com/@TravisKnappMusic",
+   "note": "Travis Knapp - \"None of Us is Alone\" [Official Music Video]; channel is named exactly for him and its About reads 'Folk musician based in Ithaca, NY' and plugs his album The Same Sun Rises, matching his Sonicbids bio (acoustic folk-soul, near Ithaca)."
   }
  ],
  "checked": [
@@ -67,6 +77,21 @@
    "venue": "Hopshire",
    "title": "Live Music – Cielle on Solid Ground",
    "date": "2027-01-08"
+  },
+  {
+   "venue": "Visit Ithaca",
+   "title": "Winter Village Music Camp 2027",
+   "date": "2027-01-07"
+  },
+  {
+   "venue": "Visit Ithaca",
+   "title": "Winter Village Music Camp Opening Concert",
+   "date": "2027-01-07"
+  },
+  {
+   "venue": "Visit Ithaca",
+   "title": "Vinyl Showcase",
+   "date": "2027-01-07"
   }
  ]
 }
