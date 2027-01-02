@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:45:53Z",
+ "updated": "2027-01-02T08:43:06Z",
  "videos": [
   {
    "venue": "Visit Ithaca",
@@ -27,16 +27,6 @@
    "venue": "Liquid State Brewing",
    "title": "Old Time Jam",
    "date": "2027-01-04"
-  },
-  {
-   "venue": "Misc",
-   "title": "Cheers Queers",
-   "date": "2027-01-01"
-  },
-  {
-   "venue": "Misc",
-   "title": "Ithaca Gallery Night",
-   "date": "2027-01-01"
   },
   {
    "venue": "Misc",
@@ -92,6 +82,16 @@
    "venue": "Visit Ithaca",
    "title": "Vinyl Showcase",
    "date": "2027-01-07"
+  },
+  {
+   "venue": "Liquid State Brewing",
+   "title": "Camping Trip! The Musical",
+   "date": "2027-01-09"
+  },
+  {
+   "venue": "Liquid State Brewing",
+   "title": "The Newman Brothers PG EXTREME Show!",
+   "date": "2027-01-09"
   }
  ]
 }
